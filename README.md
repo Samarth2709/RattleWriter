@@ -5,7 +5,15 @@ RattleWriter studies how reliably AI agents can translate existing software into
 - [Experiment plan](plan.md) defines the dataset, baseline, review process, and success criteria.
 - [Project summary](summary.md) explains the design decisions, prior work, limitations, and later optimization phase.
 
-**Status** — Research setup. The benchmark, harness, and optimization loop have not been implemented or run.
+**Status** — Engine 001 produced a first stable sort candidate. Compilation, proof checking and independent review are pending.
+
+Run `python3 pilot.py 001 --public-only` to replay the three public cases against the original C implementation.
+
+## Translation engine
+
+[Engine 001](engines/001/README.md) makes one submission per public pilot component.
+Preview the inputs with `python3 harness/run.py --engine 001 --case 001 --dry-run`.
+The live command records the first attempt, including failures, under `runs/001/<case_id>/`.
 
 ## First trial
 

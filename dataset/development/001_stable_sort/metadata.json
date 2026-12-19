@@ -1,0 +1,15 @@
+{
+  "id": "001_stable_sort",
+  "language": "C",
+  "difficulty": "medium",
+  "license": "MIT",
+  "target": "sorter_merge_sort",
+  "domain": "0\u20131024 signed 16-bit keys. Output key:original-index pairs.",
+  "repository": "https://github.com/swenson/sort",
+  "revision": "b2066b517441c95ff6728abed11f3d7ddd5337ae",
+  "sha256": {
+    "CONTRIBUTORS.md": "aa608072d7a5b774b3f53f6f25a5f4033c60bd014537959a598d73e6d361ca86",
+    "LICENSE.md": "31dacaa455a1065a8a0e0d1f635c74d1007f024b3d58b83de694d09297040f3e",
+    "sort.h": "1b1ad2ed5454b01c7933cfdba452fb3137a9bf76e62dac440c8b79b08390b450"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "medium",
+  "revision": "3237c1496bb7566637d2bacf51c67d8c984d4e56",
+  "references": {
+    "rattle/docs/GUIDE.md": "65aba9960d27423a93f83d6cc9e3b211f6c6e9d5c50b6aff6aa08c4c3d519490",
+    "antt/docs/primer.md": "2911956546ac0cf95b1a9c47843eb838e7107e8656cdbfcc7f720e661f3725eb"
+  }
+}

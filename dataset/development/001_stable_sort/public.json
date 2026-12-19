@@ -1,0 +1,5 @@
+[
+  {"label": "empty", "args": [], "expected": ""},
+  {"label": "ties", "args": [3, 1, 3, 2], "expected": "1:1 2:3 3:0 3:2"},
+  {"label": "reverse", "args": [4, 3, 2, 1], "expected": "1:3 2:2 3:1 4:0"}
+]

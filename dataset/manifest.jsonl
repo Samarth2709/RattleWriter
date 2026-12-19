@@ -1,0 +1,1 @@
+{"id": "001_stable_sort", "language": "C", "difficulty": "medium", "license": "MIT", "target": "sorter_merge_sort", "domain": "0\u20131024 signed 16-bit keys. Output key:original-index pairs.", "repository": "https://github.com/swenson/sort", "revision": "b2066b517441c95ff6728abed11f3d7ddd5337ae"}

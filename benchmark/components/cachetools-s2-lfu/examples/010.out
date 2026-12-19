@@ -1,0 +1,63 @@
+ok
+ok
+1
+ok
+ok
+ok
+error: KeyError
+3 239
+686
+686
+781
+781
+ok
+686
+ok
+size=2 max=2 keys=2,1
+0
+ok
+ok
+error: KeyError
+ok
+error: KeyError
+error: KeyError
+ok
+ok
+ok
+ok
+error: KeyError
+ok
+ok
+error: KeyError
+drain=3:689,2:447
+447
+error: KeyError
+size=2 max=2 keys=2,3
+drain=3:689,2:447
+error: KeyError
+ok
+447
+ok
+902
+error: KeyError
+ok
+ok
+ok
+ok
+628
+ok
+ok
+300
+ok
+804
+drain=3:718,0:804
+drain=3:718,0:804
+804
+718
+ok
+drain=5:570,0:804
+ok
+drain=2:960,0:804
+error: KeyError
+size=2 max=2 keys=0,2
+drain=2:960,0:804

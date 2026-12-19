@@ -1,0 +1,153 @@
+ok
+error: KeyError
+error: KeyError
+error: KeyError
+size=0 max=8 keys=
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+size=0 max=8 keys=
+error: KeyError
+error: KeyError
+687
+drain=8:687
+ok
+error: KeyError
+2
+2
+error: KeyError
+ok
+error: KeyError
+2
+687
+error: KeyError
+ok
+error: KeyError
+ok
+error: KeyError
+error: KeyError
+ok
+error: KeyError
+error: KeyError
+error: KeyError
+643
+ok
+643
+705
+error: KeyError
+ok
+ok
+drain=6:144,3:366,2:705,8:360,7:643
+643
+drain=6:144,3:366,2:705,8:360,7:643
+705
+ok
+417
+366
+error: KeyError
+144
+ok
+error: KeyError
+ok
+drain=0:358,4:417,3:366,6:144,8:360,7:578
+360
+ok
+ok
+error: KeyError
+670
+error: KeyError
+107
+9
+ok
+error: KeyError
+1
+error: KeyError
+ok
+ok
+error: KeyError
+110
+error: KeyError
+error: KeyError
+442
+747
+drain=5:62,4:442,6:110,2:747
+error: KeyError
+error: KeyError
+error: KeyError
+ok
+drain=5:62,4:442,0:286,6:110,2:747
+747
+error: KeyError
+110
+62
+ok
+5
+0 286
+error: KeyError
+62
+62
+ok
+error: KeyError
+1
+648
+ok
+ok
+110
+error: KeyError
+ok
+648
+725
+747
+ok
+error: KeyError
+647
+647
+ok
+166
+747
+506
+ok
+ok
+7 228
+506
+648
+error: KeyError
+402
+error: KeyError
+ok
+648
+error: KeyError
+725
+725
+error: KeyError
+drain=6:402,5:62,0:87,3:332,8:648,2:747
+62
+ok
+62
+ok
+size=6 max=8 keys=2,5,8,3,0,6
+ok
+ok
+-42
+drain=6:402,7:472,0:-21,5:62,3:620,2:747,8:-42
+62
+ok
+0
+-42
+ok
+error: KeyError
+size=6 max=8 keys=2,5,3,0,6,7
+620
+error: KeyError
+472
+error: KeyError
+747
+ok
+ok
+6 402
+error: KeyError
+922
+size=5 max=8 keys=2,5,0,7,1
+size=5 max=8 keys=2,5,0,7,1
+drain=1:767,7:472,0:-21,5:516,2:747

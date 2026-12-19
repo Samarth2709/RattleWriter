@@ -1,0 +1,63 @@
+ok
+error: KeyError
+error: KeyError
+ok
+ok
+drain=0:0,1:1
+ok
+ok
+1
+0
+0
+ok
+1
+1 1
+0
+0
+0
+0
+0
+0
+ok
+ok
+1
+0
+ok
+ok
+error: KeyError
+0
+error: KeyError
+error: KeyError
+size=0 max=3 keys=0
+ok
+0
+ok
+ok
+ok
+drain=1:0,0:0
+2
+0
+0
+0
+1 0
+0
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+error: KeyError
+ok
+2
+2
+2
+error: KeyError
+error: KeyError
+error: KeyError
+size=0 max=3 keys=
+drain=

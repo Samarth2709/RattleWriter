@@ -1,0 +1,153 @@
+new 4 sized
+drain
+get 1
+drain
+state
+get 2
+set 3 1
+set 1 2
+set 0 2
+get 1
+set 8 0
+pop 9
+drain
+get 1
+set 2 5
+set 1 1
+state
+has 4
+set 7 2
+get 6
+get 1
+get 3
+has 3
+set 5 0
+pop 9
+get 8
+set 2 2
+get 3
+state
+get 6
+get 0
+has 3
+drain
+set 0 1
+del 5
+get 3
+get 8
+set 1 2
+del 3
+drain
+get 1
+drain
+get 1
+set 7 2
+set 5 2
+get 1
+popitem
+drain
+set 1 5
+get 6
+get 6
+set 3 1
+get 3
+get 1
+get 4
+state
+set 6 2
+set 6 -1
+set 2 1
+get 9
+set 8 5
+set 7 2
+get 4
+state
+len
+set 9 0
+get 7
+set 2 2
+set 5 2
+drain
+set 9 2
+set 0 1
+setdefault 0 4
+get 6
+set 4 1
+get 3
+set 4 0
+clear
+pop 8
+set 3 0
+get 3
+get 5
+set 7 0
+set 3 2
+len
+set 9 1
+state
+copy
+drain
+del 4
+has 9
+get 3
+get 2
+drain
+drain
+copy
+set 7 1
+get 2
+set 1 1
+drain
+get 4
+drain
+del 1
+copy
+set 8 1
+pop 3
+getd 7 0
+has 5
+set 5 1
+del 7
+has 7
+len
+pop 2
+drain
+get 9
+del 3
+state
+set 5 1
+has 4
+get 4
+has 1
+get 3
+set 8 4
+get 5
+set 9 0
+get 5
+set 6 0
+get 8
+set 2 2
+set 4 1
+get 7
+popd 7 1
+popd 3 0
+get 5
+get 8
+has 8
+has 0
+get 4
+get 8
+get 0
+set 3 0
+copy
+get 6
+get 5
+getd 3 0
+set 2 1
+set 6 0
+popitem
+get 8
+has 9
+get 7
+state
+drain

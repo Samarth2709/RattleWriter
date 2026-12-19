@@ -1,0 +1,51 @@
+{
+ "id": "cachetools-s2-lfu",
+ "repo": "tkem/cachetools",
+ "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+ "upstream_dir": "cachetools",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S2",
+ "summary": "A bounded cache that evicts the least frequently used key, with optional per-value sizes.",
+ "domain": "A script whose first line is `new <maxsize>` or `new <maxsize> sized`, followed by operations from the README, one per line, at most 100,000 bytes. Every number is a canonical decimal integer in signed 64 bits. In a sized cache maxsize is below 2^62, so no sum of two sizes leaves signed 64 bits. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/cachetools/__init__.py",
+   "lines": [
+    [
+     28,
+     45
+    ],
+    [
+     54,
+     185
+    ],
+    [
+     226,
+     235
+    ],
+    [
+     239,
+     297
+    ],
+    [
+     306,
+     340
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/cachetools",
+   "upstream": "src/cachetools"
+  }
+ ],
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ],
+ "timeout_s": 5
+}

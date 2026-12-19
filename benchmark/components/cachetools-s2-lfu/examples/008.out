@@ -1,0 +1,153 @@
+ok
+drain=
+error: KeyError
+drain=
+size=0 max=4 keys=
+error: KeyError
+ok
+ok
+ok
+2
+ok
+error: KeyError
+drain=0:2,8:0,1:2
+2
+error: ValueError
+ok
+size=3 max=4 keys=1,0,8
+0
+ok
+error: KeyError
+1
+error: KeyError
+0
+ok
+error: KeyError
+0
+ok
+error: KeyError
+size=3 max=4 keys=1,8,5,2
+error: KeyError
+error: KeyError
+0
+drain=5:0,2:2,8:0,1:1
+ok
+ok
+error: KeyError
+0
+ok
+error: KeyError
+drain=0:1,8:0,1:2
+2
+drain=0:1,8:0,1:2
+2
+ok
+ok
+2
+5 2
+drain=8:0,1:2
+error: ValueError
+error: KeyError
+error: KeyError
+ok
+1
+2
+error: KeyError
+size=3 max=4 keys=1,8,3
+ok
+error: ValueError
+ok
+error: KeyError
+error: ValueError
+ok
+error: KeyError
+size=4 max=4 keys=1,8,7
+3
+ok
+2
+ok
+ok
+drain=5:2,8:0,1:2
+ok
+ok
+1
+error: KeyError
+ok
+error: KeyError
+ok
+ok
+error: KeyError
+ok
+0
+error: KeyError
+ok
+ok
+2
+ok
+size=3 max=4 keys=3,7,9
+ok
+drain=7:0,9:1,3:2
+error: KeyError
+1
+2
+error: KeyError
+drain=7:0,9:1,3:2
+drain=7:0,9:1,3:2
+ok
+ok
+error: KeyError
+ok
+drain=1:1,7:1,3:2
+error: KeyError
+drain=1:1,7:1,3:2
+ok
+ok
+ok
+2
+1
+0
+ok
+ok
+0
+2
+error: KeyError
+drain=8:1,5:1
+error: KeyError
+error: KeyError
+size=2 max=4 keys=8,5
+ok
+0
+error: KeyError
+0
+error: KeyError
+ok
+error: KeyError
+ok
+error: KeyError
+ok
+4
+ok
+ok
+error: KeyError
+1
+0
+error: KeyError
+error: KeyError
+0
+0
+1
+error: KeyError
+error: KeyError
+ok
+ok
+error: KeyError
+error: KeyError
+0
+ok
+ok
+6 0
+error: KeyError
+0
+error: KeyError
+size=2 max=4 keys=2,4,3
+drain=4:1,3:0,2:1

@@ -1,0 +1,63 @@
+new 3
+set 1 578
+has 1
+get 1
+set 1 527
+set 2 809
+state
+set 2 -41
+set 1 372
+set 1 484
+set 0 819
+drain
+drain
+set 2 -20
+set 3 23
+setdefault 3 488
+getd 1 142
+get 0
+del 2
+popitem
+get 0
+get 1
+has 3
+clear
+state
+set 0 331
+set 1 964
+state
+set 3 769
+set 1 824
+popd 1 208
+set 2 539
+set 2 528
+copy
+copy
+get 0
+has 3
+set 3 -10
+get 0
+set 0 752
+set 3 908
+set 2 845
+state
+set 2 255
+set 1 534
+set 1 45
+set 0 600
+get 2
+set 1 827
+state
+set 1 592
+set 0 839
+set 1 336
+state
+set 1 263
+clear
+clear
+has 2
+state
+get 1
+get 0
+state
+drain

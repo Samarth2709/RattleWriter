@@ -1,0 +1,28 @@
+new 4
+set 0 481
+drain
+get 1
+get 0
+get 2
+get 0
+get 1
+get 3
+set 3 869
+get 2
+len
+pop 0
+setdefault 0 134
+get 3
+get 1
+get 3
+set 2 775
+get 0
+get 3
+get 1
+get 3
+set 2 979
+get 1
+get 1
+del 2
+state
+drain

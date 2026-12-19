@@ -1,0 +1,63 @@
+new 2
+has 0
+popd 1 155
+get 0
+get 1
+len
+get 0
+has 1
+get 1
+get 0
+get 0
+set 0 887
+set 0 220
+get 1
+get 1
+get 1
+get 0
+del 1
+set 0 660
+get 0
+set 1 852
+get 1
+get 0
+get 1
+popitem
+get 0
+popitem
+del 1
+get 0
+set 0 869
+get 0
+popd 0 519
+get 1
+get 0
+get 1
+del 0
+get 0
+get 1
+get 1
+get 1
+get 1
+get 1
+get 0
+state
+copy
+set 0 572
+get 1
+get 1
+set 0 630
+pop 1
+set 0 269
+setdefault 0 388
+set 1 683
+get 1
+get 1
+get 0
+set 1 47
+get 0
+get 1
+get 1
+get 0
+state
+drain

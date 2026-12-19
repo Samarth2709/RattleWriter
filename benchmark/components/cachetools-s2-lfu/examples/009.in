@@ -1,0 +1,63 @@
+new 3 sized
+get 0
+get 1
+set 0 0
+set 1 1
+drain
+set 0 2
+set 0 0
+get 1
+get 0
+get 0
+set 0 0
+has 0
+popitem
+get 0
+get 0
+get 0
+get 0
+popd 1 0
+get 0
+set 0 0
+set 1 0
+has 0
+get 1
+set 0 0
+del 1
+get 1
+has 1
+get 1
+pop 1
+state
+set 1 0
+get 1
+set 0 1
+set 0 0
+set 0 0
+drain
+len
+get 0
+get 0
+pop 0
+popitem
+has 0
+get 0
+get 0
+get 1
+get 0
+get 0
+get 0
+get 0
+get 0
+get 0
+get 1
+get 1
+set 0 2
+get 0
+setdefault 0 0
+pop 0
+get 0
+get 0
+get 0
+state
+drain

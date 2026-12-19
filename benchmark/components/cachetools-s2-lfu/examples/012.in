@@ -1,0 +1,153 @@
+new 2
+set 1 17
+set 1 856
+set 1 452
+set 0 172
+set 0 227
+set 0 753
+set 0 578
+setdefault 0 101
+set 1 870
+popd 1 835
+set 1 409
+set 1 934
+set 0 14
+set 0 442
+pop 0
+set 0 970
+set 1 902
+get 0
+set 1 815
+drain
+set 0 943
+set 1 39
+get 0
+set 0 865
+set 1 134
+set 0 477
+set 1 568
+has 0
+popd 0 33
+set 1 444
+set 0 168
+setdefault 1 964
+set 1 525
+state
+set 1 67
+set 0 690
+set 1 43
+has 0
+set 0 952
+clear
+drain
+getd 1 393
+set 1 313
+del 1
+set 0 536
+drain
+has 1
+set 1 800
+del 0
+pop 1
+set 0 349
+popd 0 870
+set 1 610
+set 0 760
+get 1
+set 1 629
+get 0
+set 1 315
+del 1
+set 1 -28
+set 0 697
+get 0
+get 0
+set 0 702
+set 0 610
+pop 1
+set 0 965
+del 0
+set 0 308
+set 1 -18
+state
+set 1 987
+getd 0 214
+has 1
+set 0 691
+del 0
+set 0 859
+set 0 734
+set 0 160
+set 0 0
+get 1
+set 0 740
+get 0
+set 0 364
+set 0 592
+get 1
+set 0 948
+drain
+set 0 591
+set 1 903
+set 0 134
+has 1
+getd 1 202
+popitem
+get 0
+copy
+set 1 512
+popitem
+del 1
+set 1 -5
+state
+set 0 866
+pop 0
+get 1
+set 0 469
+set 1 651
+set 0 -17
+get 0
+set 1 123
+popitem
+set 1 518
+set 1 746
+set 0 811
+popitem
+set 0 150
+set 1 779
+set 1 312
+get 1
+get 1
+get 0
+set 1 842
+copy
+set 1 382
+get 0
+drain
+has 1
+popd 1 435
+get 1
+copy
+set 1 50
+set 1 -28
+getd 1 106
+set 1 518
+get 1
+set 0 573
+set 0 754
+state
+popd 1 869
+set 0 612
+set 0 622
+popitem
+get 1
+has 0
+drain
+set 0 479
+setdefault 1 19
+set 1 932
+get 0
+state
+get 1
+state
+drain

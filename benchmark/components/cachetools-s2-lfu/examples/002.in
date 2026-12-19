@@ -1,0 +1,9 @@
+new 3 sized
+set 1 2
+set 2 2
+state
+set 3 4
+state
+set 4 -1
+popitem
+popitem

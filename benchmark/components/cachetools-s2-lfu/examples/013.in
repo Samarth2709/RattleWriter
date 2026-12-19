@@ -1,0 +1,13 @@
+new 1 sized
+setdefault 1 2
+set 0 -1
+set 1 1
+set 0 2
+set 0 0
+get 0
+set 1 0
+set 1 0
+set 0 0
+get 0
+state
+drain

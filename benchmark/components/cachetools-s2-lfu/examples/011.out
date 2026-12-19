@@ -1,0 +1,63 @@
+ok
+ok
+1
+578
+ok
+ok
+size=2 max=3 keys=1,2
+ok
+ok
+ok
+ok
+drain=0:819,2:-41,1:484
+drain=0:819,2:-41,1:484
+ok
+ok
+23
+484
+error: KeyError
+ok
+3 23
+error: KeyError
+484
+0
+ok
+size=0 max=3 keys=
+ok
+ok
+size=2 max=3 keys=0,1
+ok
+ok
+824
+ok
+ok
+ok
+ok
+331
+1
+ok
+331
+ok
+ok
+ok
+size=3 max=3 keys=0,3,2
+ok
+ok
+ok
+ok
+255
+ok
+size=3 max=3 keys=0,2,1
+ok
+ok
+ok
+size=3 max=3 keys=0,2,1
+ok
+ok
+ok
+0
+size=0 max=3 keys=
+error: KeyError
+error: KeyError
+size=0 max=3 keys=
+drain=

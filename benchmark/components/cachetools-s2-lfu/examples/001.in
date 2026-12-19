@@ -1,0 +1,8 @@
+new 2
+set 1 10
+set 2 20
+get 1
+set 3 30
+state
+drain
+pop 9

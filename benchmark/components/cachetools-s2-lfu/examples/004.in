@@ -1,0 +1,4 @@
+new 0
+set 1 1
+getd 1 5
+popitem

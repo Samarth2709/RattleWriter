@@ -1,0 +1,153 @@
+new 8
+get 2
+get 2
+get 1
+state
+get 4
+get 3
+get 7
+get 0
+state
+get 8
+get 4
+setdefault 8 687
+drain
+set 0 2
+get 1
+get 0
+get 0
+get 4
+set 7 456
+get 6
+pop 0
+get 8
+get 5
+set 7 643
+get 2
+set 2 705
+get 1
+get 6
+copy
+del 3
+pop 4
+get 0
+get 7
+set 8 360
+get 7
+get 2
+get 4
+set 6 144
+set 3 366
+drain
+get 7
+drain
+popd 2 440
+set 4 417
+get 4
+get 3
+get 0
+get 6
+set 0 358
+pop 2
+set 7 578
+drain
+get 8
+clear
+set 2 9
+get 4
+popd 5 670
+get 0
+popd 4 107
+get 2
+set 2 747
+get 4
+len
+get 0
+set 6 110
+set 5 62
+get 8
+get 6
+get 3
+get 3
+setdefault 4 442
+get 2
+drain
+get 7
+get 7
+get 0
+set 0 286
+drain
+get 2
+get 7
+get 6
+get 5
+set 4 166
+len
+popitem
+get 8
+get 5
+get 5
+set 8 648
+get 7
+has 2
+get 8
+set 3 199
+set 1 725
+get 6
+get 0
+set 0 647
+get 8
+get 1
+get 2
+del 6
+get 6
+get 0
+get 0
+set 3 506
+pop 4
+get 2
+get 3
+set 0 87
+set 7 228
+popitem
+get 3
+setdefault 8 247
+get 6
+setdefault 6 402
+get 7
+set 3 332
+get 8
+get 7
+get 1
+popd 1 201
+pop 7
+drain
+get 5
+set 0 -21
+get 5
+set 8 -42
+state
+set 7 472
+set 3 620
+get 8
+drain
+get 5
+set 5 516
+has 1
+get 8
+del 8
+get 1
+state
+get 3
+get 4
+get 7
+get 1
+get 2
+del 3
+set 1 767
+popitem
+get 6
+getd 8 922
+state
+state
+drain

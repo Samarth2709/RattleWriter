@@ -1,0 +1,7 @@
+new 5 sized
+set 3 5
+set 2 1
+clear
+set 1 2
+state
+drain

@@ -1,0 +1,28 @@
+new 3
+get 2
+get 0
+set 1 888
+set 1 703
+len
+set 0 286
+set 2 76
+set 1 447
+set 2 54
+drain
+set 0 119
+set 2 791
+set 0 489
+set 1 634
+set 1 612
+del 0
+set 0 517
+get 1
+set 0 491
+set 0 412
+set 2 93
+set 1 979
+set 0 749
+set 1 678
+pop 2
+state
+drain

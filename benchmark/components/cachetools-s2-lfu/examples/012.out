@@ -1,0 +1,153 @@
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+ok
+578
+ok
+870
+ok
+ok
+ok
+ok
+442
+ok
+ok
+970
+ok
+drain=0:970,1:815
+ok
+ok
+943
+ok
+ok
+ok
+ok
+1
+477
+ok
+ok
+444
+ok
+size=2 max=2 keys=1,0
+ok
+ok
+ok
+1
+ok
+ok
+drain=
+393
+ok
+ok
+ok
+drain=0:536
+0
+ok
+ok
+800
+ok
+349
+ok
+ok
+610
+ok
+760
+ok
+ok
+ok
+ok
+697
+697
+ok
+ok
+-28
+ok
+ok
+ok
+ok
+size=2 max=2 keys=0,1
+ok
+308
+1
+ok
+ok
+ok
+ok
+ok
+ok
+987
+ok
+740
+ok
+ok
+987
+ok
+drain=1:987,0:948
+ok
+ok
+ok
+1
+903
+1 903
+134
+ok
+ok
+1 512
+error: KeyError
+ok
+size=2 max=2 keys=0,1
+ok
+866
+-5
+ok
+ok
+ok
+-17
+ok
+0 -17
+ok
+ok
+ok
+0 811
+ok
+ok
+ok
+312
+312
+150
+ok
+ok
+ok
+150
+drain=0:150,1:382
+1
+382
+error: KeyError
+ok
+ok
+ok
+-28
+ok
+518
+ok
+ok
+size=2 max=2 keys=0,1
+518
+ok
+ok
+0 622
+error: KeyError
+0
+drain=
+ok
+19
+ok
+479
+size=2 max=2 keys=0,1
+932
+size=2 max=2 keys=0,1
+drain=0:479,1:932

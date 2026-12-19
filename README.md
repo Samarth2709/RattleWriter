@@ -2,6 +2,16 @@
 
 RattleWriter studies how reliably AI agents can translate existing software into [Rattle](https://github.com/anthropics/rattle) while preserving the behavior and guarantees of the original.
 
+## Research questions
+
+1. **Proof validity** — Are the translation’s stated properties proven?
+2. **Specification completeness** — Do those properties capture the original program’s guarantees?
+3. **Implementation coverage** — Do the proofs apply to the executable code that actually runs?
+
+A proof that a sort puts records in order can still leave a question unanswered. When two records have equal keys, do they keep their original order?
+
+## Project overview
+
 - [Experiment plan](plan.md) defines the dataset, baseline, review process, and success criteria.
 - [Project summary](summary.md) explains the design decisions, prior work, limitations, and later optimization phase.
 

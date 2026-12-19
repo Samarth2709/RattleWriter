@@ -33,9 +33,11 @@ Existing Lean proofs could still support a separate benchmark. Hide the proofs, 
 
 ## How the first experiment works
 
-Start with small C and Rust components. Give the translator one attempt. Freeze its answer and have a separate reviewer inspect both versions and compare runs on identical inputs. Save reproducible evidence for each finding. Two agents can share a misconception, so agreement alone is insufficient.
+The benchmark is separate from the engines that translate, so it stays fixed while engines change. Each component is a whole program with a small runner, a declared input domain, public files for the engine and a large frozen set of hidden inputs. The original program supplies every expected output. Components span Python, C and Rust, several kinds of code and five sizes from one function to a whole codebase. An agent may translate one kind of code well and another badly, so no single kind should decide the result.
 
-The first milestone is **10 distinct, confirmed omissions across the development set** within a fixed review budget. Use those cases to improve the instructions. Evaluate on untouched repositories under the same budget. Fewer findings mean little if the reviewer searched less, more builds failed, or the translator ruled out difficult inputs.
+A finished translation passes four gates in order. It builds. It matches the original on the hidden inputs. Rattle's proved build accepts it. An independent audit confirms no lost invariant. The audit agent proposes issues, and a program confirms each one with an input or a verified variant of the port. Two agents can share a misconception, so agreement alone is insufficient.
+
+The result is a list of confirmed issues grouped into recurring classes. Revise an engine to reduce those classes on development repositories, then compare engines on held-out repositories under the same benchmark version. Fewer issues mean little if the audit searched less, more builds failed, or the translator ruled out difficult inputs. The audit is therefore the same for every engine, and failed builds are reported separately.
 
 The eventual harness should run the same build, replay, and reporting steps for Codex, Claude Code, or another agent. For large repositories, use build and dependency information to group mutually dependent functions and shared state. Work from dependencies toward callers. Keep the relevant tests, assumptions, and unresolved questions with each component. Recheck the whole application after integration.
 

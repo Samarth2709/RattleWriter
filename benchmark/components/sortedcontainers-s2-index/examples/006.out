@@ -1,0 +1,9 @@
+error: IndexError
+error: IndexError
+error: IndexError
+none
+none
+ok
+error: IndexError
+error: IndexError
+len=1 load=1000 offset=0 index=[] maxes=[42] lists=[42]

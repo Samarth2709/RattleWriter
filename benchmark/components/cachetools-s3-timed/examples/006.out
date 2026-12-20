@@ -1,0 +1,9 @@
+ok
+ok
+frozen=0 depth=1
+t=10
+now=0 clock=10 calls=2
+1
+unfrozen=10 depth=0
+now=10 clock=10 calls=4
+0

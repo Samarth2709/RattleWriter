@@ -1,0 +1,3 @@
+get standard2 Ac2d3h4s5c
+get standard2 2c3d4h5s6c
+cmp standard Ac2d3h4s5c | standard2 Ac2d3h4s5c

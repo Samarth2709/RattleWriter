@@ -1,0 +1,6 @@
+new ttl 3 5 manual subsized raise
+ttl
+sizeof 1/4/2
+set 1 10/2/0
+set 2 20/3/0
+state

@@ -1,0 +1,9 @@
+new ttl 2 10 manual unsized raise
+clock 5
+set 1 1/1/0
+clock 0
+set 2 2/1/0
+clock 12
+expire
+clock 15
+expire

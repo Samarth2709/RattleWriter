@@ -1,0 +1,4 @@
+new lru 2 unsized nostore
+get 1
+has 1
+state

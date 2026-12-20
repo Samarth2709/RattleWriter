@@ -1,0 +1,5 @@
+new 4 [1,1,1|1,1,1]
+add 1
+dump
+del 0
+dump

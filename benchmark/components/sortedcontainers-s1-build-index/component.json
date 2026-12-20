@@ -1,0 +1,21 @@
+{
+ "id": "sortedcontainers-s1-build-index",
+ "repo": "grantjenks/python-sortedcontainers",
+ "commit": "3ac358631f58c1347f1d6d2d92784117db0f38ed",
+ "upstream_dir": "sortedcontainers",
+ "license": "Apache-2.0",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S1",
+ "summary": "Builds the positional index of a sorted list: a tree of sublist lengths, summed in pairs and stored in one array.",
+ "domain": "Lines of sublist lengths, at most 600,000 bytes in all. A line holds one or more canonical decimal integers separated by single spaces; each is at least 1 and their sum is at most 2^63 - 1. Empty lines are ignored. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/sortedcontainers/sortedlist.py", "lines": [[626, 692]]}
+ ],
+ "provenance": [
+  {"path": "src/sortedcontainers", "upstream": "src/sortedcontainers"}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

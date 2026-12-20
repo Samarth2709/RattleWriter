@@ -1,0 +1,14 @@
+#![targets("x86_64-linux")]
+
+#[total]
+pub fn run(input: &[u8]) -> Vec<u8>
+    ensures { result ≡ specs.rev input.now }
+{
+    let mut out = Vec::new();
+    let mut i = input.len();
+    'rev: while i > 0 {
+        i -= 1;
+        out.push(input[i]);
+    }
+    out
+}

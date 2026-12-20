@@ -1,0 +1,6 @@
+new lru 5 sized raise
+set 1 10/2
+set 2 20/3
+set 3 30/4
+state
+drain

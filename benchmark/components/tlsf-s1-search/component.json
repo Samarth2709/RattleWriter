@@ -1,0 +1,59 @@
+{
+ "id": "tlsf-s1-search",
+ "repo": "sysprog21/tlsf-bsd",
+ "commit": "89d063118b9ad90cb5a8bfb5972dc088eefd941b",
+ "upstream_dir": "tlsf-bsd",
+ "license": "BSD-3-Clause",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S1",
+ "summary": "Finds the lowest set bit in a 32-bit mask and locates the smallest non-empty free-list bin in the two-level TLSF bitmaps.",
+ "domain": "Line-oriented script of bitmap operations (set, clear, find, ffs) using canonical decimal integers: fl and sl in 0..31, set masks in 0..2^32-1, ffs inputs in 1..2^32-1; empty lines are skipped; at most 100,000 bytes. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/search.c",
+   "lines": [
+    [22, 24],
+    [28, 41],
+    [61, 64],
+    [67, 68],
+    [77, 77],
+    [80, 81],
+    [83, 84],
+    [86, 88],
+    [90, 91],
+    [93, 94]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/tlsf.h",
+   "upstream": "include/tlsf.h"
+  },
+  {
+   "path": "src/search.c",
+   "upstream": "src/tlsf.c",
+   "excerpt": true,
+   "glue_lines": [
+    [1, 3]
+   ]
+  }
+ ],
+ "build": [
+  [
+   "{cc}",
+   "{cflags}",
+   "-std=gnu11",
+   "-DTLSF_MAX_POOL_BITS=39",
+   "-Isrc",
+   "-o",
+   "runner",
+   "runner.c"
+  ]
+ ],
+ "run": [
+  "./runner"
+ ],
+ "timeout_s": 5
+}

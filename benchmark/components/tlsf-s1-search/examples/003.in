@@ -1,0 +1,5 @@
+set 0 1
+find 0 0
+find 0 1
+clear
+find 0 0

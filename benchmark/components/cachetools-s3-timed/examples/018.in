@@ -1,0 +1,5 @@
+new tlru 3 val manual unsized store
+get 1
+get 2
+get1 3
+state

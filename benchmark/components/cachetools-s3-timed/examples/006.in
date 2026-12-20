@@ -1,0 +1,9 @@
+new ttl 3 5 manual unsized raise
+set 1 1/1/0
+freeze
+tick 10
+now
+has 1
+unfreeze
+now
+has 1

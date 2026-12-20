@@ -1,0 +1,5 @@
+new 4 [10]
+delat 0 0
+dump
+add -5
+dump

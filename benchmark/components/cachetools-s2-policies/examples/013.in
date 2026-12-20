@@ -1,0 +1,5 @@
+new fifo 5 subsized raise
+set 1 10/2
+set 2 20/3
+sizeof 9/4
+state

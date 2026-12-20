@@ -1,0 +1,5 @@
+new ttl 3 5 manual unsized nostore
+set 1 1/1/0
+get 99
+has 99
+state

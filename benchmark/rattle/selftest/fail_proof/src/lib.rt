@@ -1,0 +1,12 @@
+#![targets("x86_64-linux")]
+
+#[total]
+pub fn run(input: &[u8]) -> Vec<u8>
+    ensures { length result ≡ length input.now + 1 }
+{
+    let mut out = Vec::new();
+    for &b in input {
+        out.push(b);
+    }
+    out
+}

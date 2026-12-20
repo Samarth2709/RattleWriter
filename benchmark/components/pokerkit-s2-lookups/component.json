@@ -1,0 +1,20 @@
+{
+ "id": "pokerkit-s2-lookups",
+ "repo": "uoftcprg/pokerkit",
+ "commit": "5242bb90d39c9a5180df3ce01047f5a7ef25d590",
+ "upstream_dir": "pokerkit",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S2",
+ "summary": "Builds and queries all eleven poker hand strength lookup tables.",
+ "domain": "One to 20,000 lookup commands in the format of the README, at most 300,000 bytes of printable ASCII. Commands are has, get, getn, and cmp over the eleven named lookup tables. Each card string is at most 60 bytes without '|', and after normalizing '10' to 'T' and stripping commas/whitespace has length at most 22 (at most 11 cards, keeping prime-product hashes below 2^60). Malformed card strings and unknown ranks/suits are in domain. domain.py is the exact definition.",
+ "scope": [{"path": "src/pokerkit/lookups.py", "lines": [[7, 22], [33, 33], [35, 35], [37, 37], [39, 39], [41, 41], [43, 43], [45, 45], [47, 47], [49, 49], [53, 54], [89, 89], [91, 91], [95, 96], [113, 118], [120, 159], [165, 180], [196, 203], [222, 229], [244, 301], [323, 346], [368, 391], [414, 437], [444, 451], [474, 494], [515, 536], [543, 547], [568, 575], [596, 604], [625, 637], [658, 658]]}],
+ "provenance": [
+  {"path": "src/pokerkit/lookups.py", "upstream": "pokerkit/lookups.py"},
+  {"path": "src/pokerkit/utilities.py", "upstream": "pokerkit/utilities.py"}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

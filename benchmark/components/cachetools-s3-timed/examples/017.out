@@ -1,0 +1,7 @@
+ok
+ok
+ok
+walk=1,2
+size=4 max=6 len=4 clock=0 tcalls=10 scalls=0 ttucalls=0 items=1:1/1/0,2:2/1/0,1001:1/1/5,1002:2/1/5
+walk=1
+size=0 max=6 len=0 clock=0 tcalls=16 scalls=0 ttucalls=0 items=

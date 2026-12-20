@@ -1,0 +1,7 @@
+new ttl 2 1 manual unsized raise
+set 1 1/1/0
+ddup
+tick 1
+state
+swap
+state

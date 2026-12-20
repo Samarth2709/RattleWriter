@@ -1,0 +1,8 @@
+add 5
+add 1
+add 3
+dump
+at 1
+at -1
+del 0
+dump

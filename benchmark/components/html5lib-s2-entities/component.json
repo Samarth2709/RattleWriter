@@ -1,0 +1,26 @@
+{
+ "id": "html5lib-s2-entities",
+ "repo": "html5lib/html5lib-python",
+ "commit": "fd4f032bc090d44fb11a84b352dad7cbee0a4745",
+ "upstream_dir": "html5lib",
+ "license": "MIT",
+ "language": "python",
+ "type": "format-processor",
+ "size": "S2",
+ "summary": "Decodes HTML5 named and numeric character references in data and attribute contexts using html5lib's entity trie.",
+ "domain": "UTF-8 text of at most 1,000,000 bytes. Each non-empty line is `<mode> <text>` where `<mode>` is `d` (data/RCDATA), `q` (double-quoted attribute), `s` (single-quoted attribute), or `u` (unquoted attribute), and `<text>` uses only valid backslash escapes (`\\\\`, `\\n`, `\\r`, `\\t`, `\\f`, `\\0`). Any numeric reference at the start of decoded `<text>` has at most 4,000 digits and a value fitting in signed 64 bits. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/html5lib/_tokenizer.py", "lines": [[20, 78], [85, 175]]},
+  {"path": "src/html5lib/_trie/_base.py", "lines": [[28, 36]]},
+  {"path": "src/html5lib/_trie/py.py", "lines": [[19, 20], [54, 67]]}
+ ],
+ "provenance": [
+  {"path": "src/html5lib/_tokenizer.py", "upstream": "html5lib/_tokenizer.py", "excerpt": true, "glue_lines": [[1, 1]]},
+  {"path": "src/html5lib/constants.py", "upstream": "html5lib/constants.py", "excerpt": true, "glue_lines": [[1, 1]]},
+  {"path": "src/html5lib/_trie", "upstream": "html5lib/_trie"},
+  {"path": "src/html5lib/__init__.py", "upstream": null, "reason": "Empty package marker. Upstream's __init__.py imports the whole library, which this component does not ship."}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

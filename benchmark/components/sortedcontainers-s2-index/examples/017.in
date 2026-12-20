@@ -1,0 +1,27 @@
+new 6 []
+del 9
+at -6
+add -13
+at 13
+add 17
+add 18
+add -17
+add -10
+add 3
+add -7
+dump
+del -7
+at 9
+dump
+add -9
+add 12
+dump
+del -7
+add 17
+del 3
+add 0
+add -2
+del -8
+dump
+add -14
+dump

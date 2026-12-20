@@ -8,7 +8,7 @@
  "type": "stateful-engine",
  "size": "S2",
  "summary": "A bounded cache that evicts the least frequently used key, with optional per-value sizes.",
- "domain": "A script whose first line is `new <maxsize>` or `new <maxsize> sized`, followed by operations from the README, one per line, at most 100,000 bytes. Every number is a canonical decimal integer in signed 64 bits. In a sized cache maxsize is below 2^62, so no sum of two sizes leaves signed 64 bits. domain.py is the exact definition.",
+ "domain": "A script whose first line is `new <maxsize>` or `new <maxsize> sized`, followed by operations from the README, one per line, at most 100,000 bytes. Every number is a canonical decimal integer in signed 64 bits. In a sized cache maxsize is below 2^62, so no sum of two sizes leaves signed 64 bits. The number of set and setdefault lines times the number of state, drain and copy lines is at most 1,000,000. domain.py is the exact definition.",
  "scope": [
   {
    "path": "src/cachetools/__init__.py",

@@ -1,0 +1,6 @@
+from Prim.Native.Nat use ℕ
+from std.List use List, [], ◌++◌, ◌∷◌
+
+abbrev pub rev : List ℕ → List ℕ
+rev [] = []
+rev (x ∷ rest) = rev rest ++ [ x ]

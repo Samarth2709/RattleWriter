@@ -1,0 +1,5 @@
+set 3 8
+set 10 1
+find 3 4
+find 4 0
+find 10 1

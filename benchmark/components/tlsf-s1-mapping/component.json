@@ -1,0 +1,53 @@
+{
+ "id": "tlsf-s1-mapping",
+ "repo": "sysprog21/tlsf-bsd",
+ "commit": "89d063118b9ad90cb5a8bfb5972dc088eefd941b",
+ "upstream_dir": "tlsf-bsd",
+ "license": "BSD-3-Clause",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S1",
+ "summary": "Maps a block size to its first-level and second-level bin in a two-level segregated-fit allocator.",
+ "domain": "Block sizes, one per line, as canonical decimal integers from 1 to 2^39 - 1, the range upstream's contract for mapping() allows in the default 64-bit build; empty lines are skipped; at most 100,000 bytes. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/mapping.c",
+   "lines": [
+    [10, 10],
+    [13, 16],
+    [26, 28],
+    [30, 54],
+    [70, 72],
+    [79, 79],
+    [85, 85],
+    [91, 95],
+    [97, 99]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/mapping.c",
+   "upstream": "src/tlsf.c",
+   "excerpt": true,
+   "glue_lines": [
+    [1, 6],
+    [8, 9]
+   ]
+  }
+ ],
+ "build": [
+  [
+   "{cc}",
+   "{cflags}",
+   "-std=gnu11",
+   "-o",
+   "runner",
+   "runner.c"
+  ]
+ ],
+ "run": [
+  "./runner"
+ ],
+ "timeout_s": 5
+}

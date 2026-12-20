@@ -1,0 +1,67 @@
+{
+ "id": "cachetools-s3-timed",
+ "repo": "tkem/cachetools",
+ "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+ "upstream_dir": "cachetools",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S3",
+ "summary": "Time-aware bounded caches (Cache, _TimedCache, TTLCache, TLRUCache) with input-controlled clocks, nested freezes, custom ttu, and copy/deepcopy.",
+ "domain": "An ASCII script of operations, one per line, at most 100,000 bytes, starting with an empty unsized TTLCache(0, ttl=1) in both active and saved slots. Keys, timestamps, TTLs, and value fields are canonical decimal integers within [-2^60, 2^60] (ticks in [-2^45, 2^45], unsized maxsize in [-2^60, 2^62), sized/subsized maxsize < 2^62) so no time+ttl or size sum can overflow signed 64-bit arithmetic. Values are `<payload>/<size>/<ttl>`. Total potential insertions are at most 50,000, `walk add` appears at most 5 times, `fill` counts are in [0, 50000], and potential insertions times whole-cache operations is at most 500,000. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/cachetools/__init__.py",
+   "lines": [
+    [
+     28,
+     45
+    ],
+    [
+     54,
+     185
+    ],
+    [
+     441,
+     474
+    ],
+    [
+     478,
+     489
+    ],
+    [
+     495,
+     528
+    ],
+    [
+     533,
+     542
+    ],
+    [
+     546,
+     640
+    ],
+    [
+     653,
+     703
+    ],
+    [
+     705,
+     858
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/cachetools",
+   "upstream": "src/cachetools"
+  }
+ ],
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ],
+ "timeout_s": 5
+}

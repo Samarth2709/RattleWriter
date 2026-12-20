@@ -1,0 +1,27 @@
+new 8 []
+add 8
+add -13
+add -13
+add 9
+add -1
+del -10
+add 7
+add 13
+at 12
+at 15
+del -5
+at -12
+del -5
+at 3
+add -18
+add -5
+add -19
+at -15
+add 9
+add 15
+add 12
+add -13
+add 8
+add -2
+add 10
+dump

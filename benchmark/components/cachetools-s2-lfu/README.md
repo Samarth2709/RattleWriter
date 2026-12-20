@@ -46,5 +46,6 @@ the single line `error: ValueError`.
 
 Scripts in the format above, at most 100,000 bytes. Every number is a canonical decimal integer (no
 leading zeros, no `+`, no `-0`) that fits in signed 64 bits. In a sized cache `maxsize` is below 2^62,
-so no sum of two sizes leaves signed 64 bits. [domain.py](domain.py) is the exact definition; anything
-it rejects is never tested.
+so no sum of two sizes leaves signed 64 bits. To bound the running time, the number of `set` and
+`setdefault` lines times the number of `state`, `drain` and `copy` lines is at most 1,000,000.
+[domain.py](domain.py) is the exact definition; anything it rejects is never tested.

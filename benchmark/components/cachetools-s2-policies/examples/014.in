@@ -1,0 +1,5 @@
+new lru 2 subdefault raise
+set 1 10/9
+set 2 20/9
+sizeof 9/4
+state

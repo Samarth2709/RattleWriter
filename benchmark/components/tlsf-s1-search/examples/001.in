@@ -1,0 +1,5 @@
+set 2 20
+find 2 0
+find 2 3
+find 2 5
+ffs 20

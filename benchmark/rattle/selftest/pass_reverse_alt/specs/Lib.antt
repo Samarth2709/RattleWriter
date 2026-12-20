@@ -1,0 +1,8 @@
+-- Reverse a list of bytes (same spec as pass_reverse, with extra comments and spacing).
+from Prim.Native.Nat use ℕ
+from std.List use List, [], ◌++◌, ◌∷◌
+
+{- Block comment ignored by same-contracts -}
+abbrev pub rev : List ℕ → List ℕ
+rev []         = []
+rev (x ∷ rest) = rev rest ++ [ x ]

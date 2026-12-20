@@ -1,0 +1,21 @@
+{
+ "id": "sortedcontainers-s2-index",
+ "repo": "grantjenks/python-sortedcontainers",
+ "commit": "3ac358631f58c1347f1d6d2d92784117db0f38ed",
+ "upstream_dir": "sortedcontainers",
+ "license": "Apache-2.0",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S2",
+ "summary": "Keeps a sorted list in balanced sublists: inserts, deletes, splits, merges, and the tree that maps positions to sublists and back.",
+ "domain": "Scripts of the operations in the README, one per line, at most 600,000 bytes. Values are signed 64-bit integers, positions lie within +-2^62, load factors between 4 and 2^62 - 1. The sublists given to `new` are sorted, not empty, at most twice the load factor long, and all but the last at least half the load factor long. A bound on the total work keeps every script fast. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/sortedcontainers/sortedlist.py", "lines": [[193, 259], [400, 692]]}
+ ],
+ "provenance": [
+  {"path": "src/sortedcontainers", "upstream": "src/sortedcontainers"}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

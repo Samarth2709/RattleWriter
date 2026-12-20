@@ -1,0 +1,9 @@
+at 0
+at -1
+del 0
+loc 0 0
+delat 0 0
+add 42
+at 1
+at -2
+dump

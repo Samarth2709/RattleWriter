@@ -1,0 +1,51 @@
+{
+ "id": "cachetools-s2-policies",
+ "repo": "tkem/cachetools",
+ "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+ "upstream_dir": "cachetools",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S2",
+ "summary": "Base Cache plus FIFO, LRU, and Random Replacement caches with custom getsizeof, __missing__ hooks, and deterministic choice functions.",
+ "domain": "An ASCII script of operations, one per line, at most 100,000 bytes, starting with an empty unsized FIFOCache(0) in both active and saved slots. Every integer is a canonical decimal signed 64-bit integer. Values are `<payload>/<size>`. In `sized` and `subsized` modes, `maxsize < 2^62`. For `rr` with `choice_mode == default`, `size_mode` must be `unsized` and `maxsize <= 1` so `random.choice` is only ever called on a singleton sequence. Total potential insertions (`set`, `setdefault`, `setdefault1`, `get`, plus `fill` counts) are at most 50,000, `fill` counts are in [0, 50000] with keys in signed 64 bits, and potential insertions times whole-cache operations (`state`, `drain`, `copy`, `dup`, `walk`) is at most 500,000. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/cachetools/__init__.py",
+   "lines": [
+    [
+     28,
+     45
+    ],
+    [
+     54,
+     185
+    ],
+    [
+     187,
+     223
+    ],
+    [
+     342,
+     387
+    ],
+    [
+     390,
+     438
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/cachetools",
+   "upstream": "src/cachetools"
+  }
+ ],
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ],
+ "timeout_s": 5
+}

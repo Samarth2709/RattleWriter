@@ -1,0 +1,6 @@
+new ttl 5 4 manual sized raise
+set 1 10/2/0
+set 2 20/3/0
+tick 2
+set 3 30/3/0
+state

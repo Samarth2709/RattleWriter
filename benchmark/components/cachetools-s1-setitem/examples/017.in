@@ -1,0 +1,8 @@
+new 3
+set 1 10/1
+has 1
+has 2
+len
+del 1
+has 1
+len

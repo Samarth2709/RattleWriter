@@ -1,0 +1,17 @@
+{
+ "id": "jimtcl-s1-number-base",
+ "repo": "msteveb/jimtcl",
+ "commit": "6c4d3293f477eb2b8b7d147fc092dca7db0832fd",
+ "upstream_dir": "jimtcl",
+ "license": "BSD-2-Clause",
+ "language": "c",
+ "type": "rule-engine",
+ "size": "S1",
+ "summary": "Finds the sign and the base prefix at the front of a number string, as Jim Tcl's integer parser does.",
+ "domain": "Zero or more lines, each ended by a newline and holding one byte string in lower-case hex (an empty line is the empty string). Any byte value may occur; a zero byte ends the string early, as in C. At most 4,000,000 bytes of input. domain.py is the exact definition.",
+ "scope": [{"path": "src/number_base.c", "lines": [[7, 55]]}],
+ "provenance": [{"path": "src/number_base.c", "upstream": "jim.c", "excerpt": true, "glue_lines": [[1, 5]]}],
+ "build": [["{cc}", "{cflags}", "-std=c99", "-o", "runner", "runner.c"]],
+ "run": ["./runner"],
+ "timeout_s": 5
+}

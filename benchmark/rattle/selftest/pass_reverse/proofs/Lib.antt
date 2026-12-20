@@ -1,0 +1,31 @@
+from RattleGenerated.Prelude use ThisTarget
+mod proofs ⦃this_target : ThisTarget⦄ where
+
+from Prim.Native.Nat use ℕ, suc, zero, ◌+◌
+from Rattle.core.specs.Lemmas.Auto use auto
+from Rattle.core.specs.Lemmas.Unsafe.Elements use take_next
+from Rattle.submission.crate.needs use run-rev-preserved-goal
+from Rattle.submission.specs use rev
+from native.List use length, take
+from std.List use List, [], append-nil, append_assoc, ◌++◌, ◌∷◌
+from std.Path use ap, refl, sym, ◌∙◌, ◌≡◌
+
+pub rev-append : (xs ys : List ℕ) → rev (xs ++ ys) ≡ rev ys ++ rev xs
+rev-append [] ys = grind append-nil
+rev-append (x ∷ xs) ys = grind (append_assoc, rev-append xs ys)
+
+pub take-all : (xs : List ℕ) → take (length xs) xs ≡ xs
+take-all [] = refl
+take-all (x ∷ xs) = ap (λ rest. x ∷ rest) (take-all xs)
+
+pub ruleset default_tactic = (auto, append-nil, append_assoc, rev-append, take-all, take_next)
+
+pub run-rev-preserved {𝓁} : run-rev-preserved-goal {𝓁}
+run-rev-preserved known =
+    let step : known.i.result + 1 ≡ known.rev.i = omega only (known.rev-test.is, known.i.is) in
+    let tk : take known.rev.i known.args.input.now ≡ take known.i.result known.args.input.now ++ [ known.element-input.value ] =
+        ap (λ n. take n known.args.input.now) (sym step) ∙ take_next known.args.input.now known.i.result known.element-input.is in
+    let rv : rev (take known.rev.i known.args.input.now) ≡ [ known.element-input.value ] ++ rev (take known.i.result known.args.input.now) =
+        ap rev tk ∙ rev-append (take known.i.result known.args.input.now) [ known.element-input.value ] in
+    (omega only (known.rev.invariant.0, known.i.is),
+     grind only (known.push.ensures.value, append_assoc, rv, known.rev.invariant.1))

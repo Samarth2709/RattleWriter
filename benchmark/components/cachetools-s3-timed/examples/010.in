@@ -1,0 +1,7 @@
+new tlru 2 val manual unsized raise
+set 1 10/1/5
+get 1
+set 1 20/1/0
+has 1
+len
+state

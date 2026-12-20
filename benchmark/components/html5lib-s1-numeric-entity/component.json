@@ -1,0 +1,23 @@
+{
+ "id": "html5lib-s1-numeric-entity",
+ "repo": "html5lib/html5lib-python",
+ "commit": "fd4f032bc090d44fb11a84b352dad7cbee0a4745",
+ "upstream_dir": "html5lib",
+ "license": "MIT",
+ "language": "python",
+ "type": "format-processor",
+ "size": "S1",
+ "summary": "Turns the digits of an HTML numeric character reference into a character, with the parse errors HTML defines.",
+ "domain": "UTF-8 text of at most 1,000,000 bytes. Each non-empty line is `d <text>` or `x <text>`, where <text> starts with a decimal or hexadecimal digit and may go on with any characters. The digits at the start of <text> number at most 4,000 and their value fits in signed 64 bits. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/html5lib/_tokenizer.py", "lines": [[11, 11], [17, 23], [27, 30], [33, 33], [36, 47], [49, 66], [69, 69], [76, 79], [81, 81]]}
+ ],
+ "provenance": [
+  {"path": "src/html5lib/_tokenizer.py", "upstream": "html5lib/_tokenizer.py", "excerpt": true, "glue_lines": [[1, 1]]},
+  {"path": "src/html5lib/constants.py", "upstream": "html5lib/constants.py", "excerpt": true, "glue_lines": [[1, 1]]},
+  {"path": "src/html5lib/__init__.py", "upstream": null, "reason": "Empty package marker. Upstream's __init__.py imports the whole library, which this component does not ship."}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

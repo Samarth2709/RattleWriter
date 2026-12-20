@@ -1,0 +1,8 @@
+new lru 2 unsized raise
+setdefault1 1
+setdefault1 1
+setdefault 2 20/1
+setdefault 2 99/1
+state
+clear
+state

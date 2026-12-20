@@ -1,0 +1,6 @@
+new tlru 5 val manual sized raise
+set 1 10/2/2
+set 2 20/3/5
+tick 2
+set 3 30/2/5
+state

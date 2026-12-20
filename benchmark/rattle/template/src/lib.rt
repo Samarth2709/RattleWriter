@@ -1,0 +1,14 @@
+#![targets("x86_64-linux")]
+
+/// Entry point called by the scorer's fixed stdin->stdout I/O shim.
+/// Replace the body and add your contracts in `specs/` and proofs in `proofs/`.
+#[total]
+pub fn run(input: &[u8]) -> Vec<u8>
+    ensures { result ≡ input.now }
+{
+    let mut out = Vec::new();
+    for &b in input {
+        out.push(b);
+    }
+    out
+}

@@ -1,0 +1,8 @@
+new ttl 3 2 manual unsized raise
+set 1 1/1/0
+tick 1
+set 2 2/1/0
+tick 1
+walk read
+raw
+expire

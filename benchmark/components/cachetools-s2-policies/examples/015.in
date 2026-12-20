@@ -1,0 +1,7 @@
+new lru 2 unsized store
+get 1
+get 2
+get1 3
+popn 3
+setdefault 3 30/1
+state

@@ -1,0 +1,47 @@
+{
+ "id": "cachetools-s1-setitem",
+ "repo": "tkem/cachetools",
+ "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+ "upstream_dir": "cachetools",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S1",
+ "summary": "Cache initialization and item insertion with unsized and sized eviction paths.",
+ "domain": "A script of ASCII operations, one per line, at most 100,000 bytes, starting with an empty unsized cache of maxsize 0. Every integer is a canonical decimal signed 64-bit integer. Values are written `<payload>/<size>`. In `sized` and `subsized` caches, `maxsize < 2^62` so sums of two sizes stay within signed 64 bits. Total insertions (`set` plus `fill` counts) are at most 50,000, `fill` counts are in [0, 50000] with keys staying in signed 64 bits, and total insertions times `state` lines is at most 500,000. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/cache.py",
+   "lines": [
+    [
+     11,
+     20
+    ],
+    [
+     28,
+     60
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/cache.py",
+   "upstream": "src/cachetools/__init__.py",
+   "excerpt": true,
+   "glue_lines": [
+    [
+     1,
+     2
+    ]
+   ],
+   "dedent": 0
+  }
+ ],
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ],
+ "timeout_s": 5
+}

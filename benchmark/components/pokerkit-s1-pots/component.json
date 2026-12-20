@@ -1,0 +1,17 @@
+{
+ "id": "pokerkit-s1-pots",
+ "repo": "uoftcprg/pokerkit",
+ "commit": "5242bb90d39c9a5180df3ce01047f5a7ef25d590",
+ "upstream_dir": "pokerkit",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S1",
+ "summary": "Splits the chips on a poker table into the main pot and the side pots.",
+ "domain": "One or more tables in the format of the README, at most 300,000 bytes. A table has 2 to 1,000 seats with chip counts up to 10^12 that are possible at a real table: bet <= put in <= starting stack, at least one player still in, and, when antes are not trimmed, every ante paid as soon as anything has been collected. The rake is an exact fraction with a denominator up to 1,000. domain.py is the exact definition.",
+ "scope": [{"path": "src/pots.py", "lines": [[128, 129], [136, 193], [203, 208]]}],
+ "provenance": [{"path": "src/pots.py", "upstream": "pokerkit/state.py", "excerpt": true, "glue_lines": [[1, 13]]}],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

@@ -1,0 +1,27 @@
+ok
+error: IndexError
+ok
+len=1 load=8 offset=0 index=[] maxes=[14] lists=[14]
+error: IndexError
+ok
+error: IndexError
+error: IndexError
+ok
+len=3 load=8 offset=0 index=[] maxes=[14] lists=[-1,10,14]
+ok
+len=4 load=8 offset=0 index=[] maxes=[14] lists=[-13,-1,10,14]
+error: IndexError
+ok
+ok
+ok
+ok
+len=8 load=8 offset=0 index=[] maxes=[14] lists=[-16,-13,-12,-1,2,4,10,14]
+ok
+ok
+ok
+0 7
+ok
+error: IndexError
+0 7
+ok
+len=13 load=8 offset=0 index=[] maxes=[16] lists=[-16,-13,-12,-4,-1,1,2,4,7,10,10,14,16]

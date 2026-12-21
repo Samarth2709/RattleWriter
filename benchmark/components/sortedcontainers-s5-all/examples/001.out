@@ -1,0 +1,4 @@
+ok
+ok
+type=SL len=4 load=1000 offset=0 index=[] maxes=[5] lists=[1,2,3,5]
+SortedList([1, 2, 3, 5])

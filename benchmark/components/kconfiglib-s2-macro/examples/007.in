@@ -1,0 +1,6 @@
+let $(warning-if,y,careful)
+let $(warning-if,n,quiet)
+let $(error-if,y,stop)
+let a = 1
+reset
+let a = 1

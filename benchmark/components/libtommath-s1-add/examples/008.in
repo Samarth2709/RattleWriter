@@ -1,0 +1,6 @@
+set 0 100000020000003 3
+set 1 ffffffffffffff 3
+set 2 0 3
+fail 1
+add 0 1 2
+add 0 1 2

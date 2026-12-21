@@ -1,0 +1,6 @@
+1:8 Characters "a &amp; "
+1:9 Characters "<"
+1:11 Characters "b>"
+1:19 EndTag "style"
+1:24 Characters "after"
+1:24 end errors=0

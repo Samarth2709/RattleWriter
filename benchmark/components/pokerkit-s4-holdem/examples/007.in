@@ -1,0 +1,7 @@
+new players=4 rake=1/20:3:1 stacks=40 antes=1
+raise 12
+call
+fold
+fold
+raise 10
+fold

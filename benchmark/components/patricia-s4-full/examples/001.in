@@ -1,0 +1,9 @@
+bytes
+insert 0 666f6f 1
+insert 0 626172 2
+insert 0 62617a 3
+len 0
+iter 0
+keys 0
+values 0
+dump 0

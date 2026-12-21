@@ -1,0 +1,4 @@
+ins 0 256 1
+take 0 256 256 1 0 256
+take none 256 256 1 0
+dump fl 0

@@ -4,5 +4,5 @@ ok
 ok
 ok
 t=13
-expired=
-size=3 max=3 len=3 clock=13 tcalls=9 scalls=0 ttucalls=3 items=1:1/1/15,2:2/1/12,3:3/1/10
+expired=2:2/1/12
+size=1 max=3 len=1 clock=13 tcalls=7 scalls=0 ttucalls=3 items=1:1/1/15

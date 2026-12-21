@@ -1,0 +1,4 @@
+sym X string foo
+eval X
+eval ! X
+eval = X X

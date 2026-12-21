@@ -1,0 +1,4 @@
+ok
+"FOO_BAR" "if FOO_BAR " "&& BAZ\n"
+"XFOO" "XFOO\n" ""
+error: KconfigError Kconfig:1

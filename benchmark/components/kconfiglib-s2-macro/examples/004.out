@@ -1,0 +1,10 @@
+ok
+ok
+ok
+ok
+ok
+vars 3
+"<variable x, immediate, value '1 12'>" 0
+"<variable y, recursive, value '1 $(x)'>" 0
+"<variable z, recursive, value 'new'>" 0
+env 

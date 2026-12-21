@@ -1,0 +1,6 @@
+tokens CONFIG sym:"FOO" end
+tokens BOOL text:"a prompt" IF sym:"BAR" end
+tokens HELP end
+tokens end
+tokens end
+tokens HELP end

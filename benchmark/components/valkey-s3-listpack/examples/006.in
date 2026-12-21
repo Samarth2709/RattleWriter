@@ -1,0 +1,4 @@
+lp appendint 1 9
+lp deleterange 2 3
+lp deleterange -2 5
+lp dump

@@ -1,0 +1,10 @@
+data null
+"a"
+"[a]"
+"`1`"
+cache
+purge
+"a"
+cache
+data [1]
+"[0]"

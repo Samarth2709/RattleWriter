@@ -1,0 +1,39 @@
+{
+ "id": "kconfiglib-s2-macro",
+ "repo": "zephyrproject-rtos/Kconfiglib",
+ "commit": "b8535af53f0650a69e52db4bf8585c09d55852e7",
+ "upstream_dir": "kconfiglib",
+ "license": "ISC",
+ "language": "python",
+ "type": "rule-engine",
+ "size": "S2",
+ "summary": "The Kconfig preprocessor: variables, user-defined and built-in functions, nested macro calls, quoted strings.",
+ "domain": "A script of at most 200,000 bytes of UTF-8 text, one command per line (README.md has the format), with at most 1,000 `$(` in a line. Text holds tab, printable ASCII and four fixed non-ASCII characters. Any macro text is in the domain, including malformed calls and endless recursion; the runner stops a script that makes 5,000 calls, nests them 400 deep or builds a value over 10,000 characters. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/preprocessor.py",
+   "lines": [
+    [10, 268],
+    [299, 319],
+    [328, 354],
+    [370, 384]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/preprocessor.py",
+   "upstream": "kconfiglib.py",
+   "excerpt": true,
+   "glue_lines": [
+    [1, 5]
+   ]
+  }
+ ],
+ "timeout_s": 5,
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ]
+}

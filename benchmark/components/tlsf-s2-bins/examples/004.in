@@ -1,0 +1,10 @@
+ins 0 32 1
+ins 1 32 1
+ins 2 32 1
+dump
+rem 1
+dump
+rem 2
+dump
+rem 0
+dump

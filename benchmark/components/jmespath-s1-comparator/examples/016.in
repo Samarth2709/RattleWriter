@@ -1,0 +1,15 @@
+eq	1	1
+eq	1	true
+eq	0	false
+ne	0	false
+eq	"a"	"a"
+ne	"a"	"b"
+lt	1	2
+gte	2	2
+lt	"2016"	"2017"
+gt	null	1
+lt	"a"	1
+lte	[1]	[2]
+eq	[1, 2]	[1,2]
+eq	{"a": 1, "b": 2}	{"b": 2, "a": 1}
+eq	[true]	[1]

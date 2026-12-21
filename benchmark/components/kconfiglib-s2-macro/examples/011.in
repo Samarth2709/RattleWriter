@@ -1,0 +1,3 @@
+whole $(args)$(args,)$(args,a,b)
+whole $(one,x) $(opt,1,2) $(one-or-more,a,b,c) $(location)
+whole $(one)

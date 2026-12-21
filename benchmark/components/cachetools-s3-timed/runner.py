@@ -28,6 +28,9 @@ class FakeTimer:
     def tick(self, delta=1):
         self.time += delta
 
+    def jump(self, time):
+        self.time = time
+
     def __deepcopy__(self, memo):
         dup = FakeTimer(auto=self.auto, start=self.time)
         dup.calls = self.calls
@@ -129,7 +132,7 @@ def main():
                 cache.timer.tick(int(parts[1]))
                 out.append("t=%d" % cache.timer.time)
             elif op == "clock":
-                cache.timer.time = int(parts[1])
+                cache.timer.jump(int(parts[1]))
                 out.append("t=%d" % cache.timer.time)
             elif op == "now":
                 v = cache.timer()

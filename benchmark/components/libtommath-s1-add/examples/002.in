@@ -1,0 +1,3 @@
+set 0 fffffff
+set 1 1
+add 0 1 2

@@ -1,0 +1,27 @@
+# hand
+blind 0 1; blind 1 2; blind 2 2; hole 0 2c 0; hole 1 2d 0; hole 2 2h 0; hole 0 2s 0; hole 1 3c 0; hole 2 3d 0
+on=1 street=0 turn=2 queue=2,0,1 call=0 min=4 pot=7 max=200 live=111 bets=1,2,2 stacks=199,198,198 total=5 pots=.
+call 2 0
+on=1 street=0 turn=0 queue=0,1 call=1 min=4 pot=8 max=200 live=111 bets=1,2,2 stacks=199,198,198 total=5 pots=.
+call 0 1
+on=1 street=0 turn=1 queue=1 call=0 min=4 pot=8 max=200 live=111 bets=2,2,2 stacks=198,198,198 total=6 pots=.
+call 1 0; collect 2,2,2 6; burn 3h; board 3s4c4d
+on=1 street=1 turn=0 queue=0,1,2 call=0 min=2 pot=6 max=198 live=111 bets=0,0,0 stacks=198,198,198 total=6 pots=0+6@0,1,2
+fold 0
+on=1 street=1 turn=1 queue=1,2 call=0 min=2 pot=6 max=198 live=011 bets=0,0,0 stacks=198,198,198 total=6 pots=0+6@1,2
+dealable 4h4s5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+dealable 4h4s5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs3h2c2s
+setup antes=0,0,0 blinds=1,2,-2 stacks=200,200,200 players=3 streets=0,1,2,3 boards=0 types=0
+seat 0 payoff=-2 hole=. up=. seen=. down=. open=. stack=0 ante=0 blind=1
+seat 1 payoff=-2 hole=2d3c up=00 seen=???? down=2d3c open=. stack=198 ante=0 blind=2
+seat 2 payoff=-2 hole=2h3d up=00 seen=???? down=2h3d open=. stack=198 ante=0 blind=2
+board 3s/4c/4d
+board 0 3s4c4d
+deck 4h4s5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+burnt=3h mucked=2c2s discarded=./././. reserved=3h2c2s
+inplay=3s4c4d2d3c2h3d away=4h4s5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs3h2c2s
+posting antes=000 next=. blinds=000 next=. collect=0
+dealing burn=0 hole=././. next=- board=0 next=-
+betting opener=0 actor=1 raise=0 count=0 acted=0 shorts=.
+showdown allin=0 folded=0 selectors=. runouts=- selected=0 return=-/0 queue=. next=-
+payout kill=000 next=. pull=000 next=. pushed=0 amounts=6

@@ -1,0 +1,12 @@
+ok
+maxsize=2 typed=1
+trace=+Lf0 -Lf0 f0(1) +Lf0 -Lf0 +Lf0 notify -Lf0
+1/1/10
+trace=+Lf0 -Lf0 f0(T) +Lf0 -Lf0 +Lf0 notify -Lf0
+2/1/10
+trace=+Lf0 -Lf0
+1/1/10
+trace=+Lf0 -Lf0
+hits=1 misses=2 max=2 cur=2
+ok
+size=2 max=2 len=2 items=(1,<int>):1/1/10,(T,<bool>):2/1/10

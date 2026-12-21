@@ -1,0 +1,29 @@
+{
+ "id": "html5lib-s4-tokenizer",
+ "repo": "html5lib/html5lib-python",
+ "commit": "fd4f032bc090d44fb11a84b352dad7cbee0a4745",
+ "upstream_dir": "html5lib",
+ "license": "MIT",
+ "language": "python",
+ "type": "format-processor",
+ "size": "S4",
+ "summary": "The HTML5 tokenizer: all tokenizer states, character references, and the chunked character stream with line and column tracking.",
+ "domain": "UTF-8 input of at most 1,000,000 bytes and 2,000 lines. Every non-empty line is `<state> <last> <parser> <follow> <chunk> <document>`; the document is any sequence of at most 200,000 code points (lone surrogates included, written with backslash escapes). Numeric character references have at most 4,000 digits and a value below 2^63, and a document has at most 10,000 distinct words. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/html5lib/_tokenizer.py"},
+  {"path": "src/html5lib/_inputstream.py", "lines": [[23, 35], [148, 289], [314, 375]]},
+  {"path": "src/html5lib/_trie/_base.py", "lines": [[28, 36]]},
+  {"path": "src/html5lib/_trie/py.py", "lines": [[9, 20], [54, 67]]}
+ ],
+ "provenance": [
+  {"path": "src/html5lib/_tokenizer.py", "upstream": "html5lib/_tokenizer.py"},
+  {"path": "src/html5lib/_inputstream.py", "upstream": "html5lib/_inputstream.py"},
+  {"path": "src/html5lib/_utils.py", "upstream": "html5lib/_utils.py"},
+  {"path": "src/html5lib/constants.py", "upstream": "html5lib/constants.py"},
+  {"path": "src/html5lib/_trie", "upstream": "html5lib/_trie"},
+  {"path": "src/html5lib/__init__.py", "upstream": null, "reason": "Empty package marker. Upstream's __init__.py imports the whole library, which this component does not ship."}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 20
+}

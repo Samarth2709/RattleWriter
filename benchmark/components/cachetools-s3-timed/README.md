@@ -62,7 +62,7 @@ One line per non-empty input line (trailing newline). Errors print `error: KeyEr
   64-bit arithmetic.
 - Total potential insertions <= 50,000, `fill` counts in `[0, 50000]` with `start + count <= 2^60`,
   at most 5 `walk add` lines, at most 100 `freeze` lines, and potential insertions times whole-cache
-  operations (`copy`, `dcopy`, `dup`, `ddup`, `state`, `drain`, `walk`) <= 500,000.
+  operations (`copy`, `dup`, `state`, `drain`, `walk`; `dcopy` and `ddup` count ten times) <= 500,000.
 
 `domain.py` is the exact machine-checkable definition.
 

@@ -1,0 +1,6 @@
+lp appendint 1 5
+lp seek 2
+lp insert before 78
+lp next
+lp prev
+lp prev

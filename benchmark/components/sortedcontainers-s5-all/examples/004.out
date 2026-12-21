@@ -1,0 +1,5 @@
+ok
+ok
+1:10
+4:40
+key=key:neg order=[2,3,4] items=[4:40,3:30,2:20] list={type=SKL key=key:neg len=3 load=1000 offset=0 index=[] maxes=[-2] keys=[-4,-3,-2] lists=[4,3,2]}

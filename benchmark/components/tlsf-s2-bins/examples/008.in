@@ -1,0 +1,6 @@
+ins 5 512 1
+ins 5 1024 3
+dump
+rem 5
+rem 5
+dump

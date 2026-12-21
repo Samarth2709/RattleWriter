@@ -1,0 +1,7 @@
+fwrap f0 rr 2 untyped first
+call f0 1
+call f0 2
+call f0 3
+take f0
+state
+raw

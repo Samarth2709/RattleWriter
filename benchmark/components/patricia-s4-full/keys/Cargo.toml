@@ -1,0 +1,13 @@
+# The crate root, src/lib.rs, compiled as it is. The runner takes the key traits from here.
+[package]
+name = "patricia_tree"
+version = "0.10.2"
+edition = "2024"
+publish = false
+
+[lib]
+path = "../src/lib.rs"
+
+[features]
+default = ["std"]
+std = []

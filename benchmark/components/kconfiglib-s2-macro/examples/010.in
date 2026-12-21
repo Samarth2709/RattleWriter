@@ -1,0 +1,4 @@
+let p = v
+str "a $(p) \"q\" \$(p)" if X
+str 'it"s'
+str "open

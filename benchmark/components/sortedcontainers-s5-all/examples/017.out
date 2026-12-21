@@ -1,0 +1,9 @@
+ok
+ok
+ok
+ok
+ok
+key=key:neg order=[-9,5,2,-4,7] items=[7:22,5:13,2:-38,-4:-24,-9:-29] list={type=SKL key=key:neg len=5 load=4 offset=0 index=[] maxes=[9] keys=[-7,-5,-2,4,9] lists=[7,5,2,-4,-9]}
+ok
+ok
+key=key:mod5 set=[-10,-8,-7,-4,-2,0,1,2,3,7] list={type=SKL key=key:mod5 len=10 load=4 offset=0 index=[] maxes=[1,3,3] keys=[0,0,1,1|2,2,2,3|3,3] lists=[-10,0,-4,1|-8,2,7,-7|-2,3]}

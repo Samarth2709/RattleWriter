@@ -81,7 +81,7 @@ def in_domain(data):
         elif op in ("copy", "dcopy", "dup", "ddup", "state", "drain"):
             if n != 1:
                 return False
-            whole += 1
+            whole += 10 if op in ("dcopy", "ddup") else 1
         elif op in ("set", "getd", "popd", "setdefault"):
             if n != 3 or not num60(parts[1]) or not value(parts[2]):
                 return False

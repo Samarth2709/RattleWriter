@@ -1,0 +1,24 @@
+stream
+stream-start 0:0:0 0:0:0 1
+tag 0:0:0 8:0:8 = =tag:x
+scalar 9:0:9 10:0:10 1 =a
+stream-end 10:1:0 10:1:0
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+tag 0:0:0 5:0:5 =!! =str
+scalar 6:0:6 7:0:7 1 =b
+stream-end 7:1:0 7:1:0
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+tag 0:0:0 1:0:1 = =!
+scalar 2:0:2 3:0:3 1 =c
+stream-end 3:1:0 3:1:0
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+tag 0:0:0 5:0:5 =! =d!
+scalar 6:0:6 7:0:7 1 =e
+stream-end 7:1:0 7:1:0
+1 none 0:0:0 0:0:0

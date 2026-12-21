@@ -1,0 +1,8 @@
+ins 0 64 1
+ins 1 64 3
+ins 2 1024 1
+dump
+take 50
+dump
+rem 0
+dump

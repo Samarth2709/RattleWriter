@@ -1,0 +1,39 @@
+/* Feature selection: each function listed here is compiled. Replaces upstream's generated
+   tommath_class.h, which works out the same kind of list from a web of dependencies. */
+#ifndef TOMMATH_CLASS_H_
+#define TOMMATH_CLASS_H_
+#define MP_ABS_C
+#define MP_ADD_C
+#define MP_ADD_D_C
+#define MP_CLAMP_C
+#define MP_CLEAR_C
+#define MP_CLEAR_MULTI_C
+#define MP_CMP_C
+#define MP_CMP_D_C
+#define MP_CMP_MAG_C
+#define MP_COPY_C
+#define MP_CUTOFFS_C
+#define MP_EXCH_C
+#define MP_GROW_C
+#define MP_INIT_C
+#define MP_INIT_MULTI_C
+#define MP_INIT_SIZE_C
+#define MP_LSHD_C
+#define MP_MUL_C
+#define MP_MUL_D_C
+#define MP_NEG_C
+#define MP_SUB_C
+#define MP_SUB_D_C
+#define MP_ZERO_C
+#define S_MP_ADD_C
+#define S_MP_COPY_DIGS_C
+#define S_MP_MUL_C
+#define S_MP_MUL_BALANCE_C
+#define S_MP_MUL_COMBA_C
+#define S_MP_MUL_KARATSUBA_C
+#define S_MP_SQR_C
+#define S_MP_SQR_COMBA_C
+#define S_MP_SQR_KARATSUBA_C
+#define S_MP_SUB_C
+#define S_MP_ZERO_DIGS_C
+#endif

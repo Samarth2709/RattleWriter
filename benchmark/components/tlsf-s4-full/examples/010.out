@@ -1,0 +1,14 @@
+dyn
+resize 144 ok
+alloc 0 8 128
+resize 408 ok
+alloc 1 144 256
+refuse_shrink 1
+resize 144 fail
+free 1 ok
+check ok
+dump fixed=0 size=144 arena=0 fl=0
+blk 8 128 0 0 -1
+sent 144 0 0 0 -1
+resize 0 ok
+free 0 ok

@@ -1,0 +1,3 @@
+line pre = CONFIG
+line depends on $(pre)_X = "$(pre)"
+dump

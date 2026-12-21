@@ -1,0 +1,6 @@
+lp append 6b6579 1
+lp append 76616c 1
+lp first
+lp find 76616c 0
+lp compare 76616c
+lp compare 33

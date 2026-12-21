@@ -1,0 +1,5 @@
+s_new 0 none [1,2,3,4]
+s_new 1 none [3,4,5,6]
+s_bin 2 0 and 1
+s_dump 2
+s_cmp 0 lt slot 1

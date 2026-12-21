@@ -1,0 +1,11 @@
+str
+scollect 0 c3a9 c3a8
+slcp 0 c3aa
+slongest 0 c3a961
+ssplit 0 c3a9 1
+siter 0
+siter 1
+sclone 1 0
+slen 0
+sinto 0 5
+slen 0

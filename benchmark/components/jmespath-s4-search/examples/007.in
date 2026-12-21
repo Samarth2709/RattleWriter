@@ -1,0 +1,7 @@
+data {"n":5}
+"abs(n, n)"
+"not_null()"
+"nope(n)"
+"length(n)"
+"n < 'a'"
+"contains('abc', `1`)"

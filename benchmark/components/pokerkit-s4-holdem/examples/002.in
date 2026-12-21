@@ -1,0 +1,13 @@
+new players=3 stacks=100,50,200
+raise 6
+call
+fold
+dump
+call
+raise 10
+raise 30
+call
+hands
+raise
+call
+dump

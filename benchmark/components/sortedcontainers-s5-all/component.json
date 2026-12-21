@@ -1,0 +1,23 @@
+{
+ "id": "sortedcontainers-s5-all",
+ "repo": "grantjenks/python-sortedcontainers",
+ "commit": "3ac358631f58c1347f1d6d2d92784117db0f38ed",
+ "upstream_dir": "sortedcontainers",
+ "license": "Apache-2.0",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S5",
+ "summary": "The complete sortedcontainers package: SortedList, SortedKeyList, SortedDict (with keys/items/values/iloc views), and SortedSet.",
+ "domain": "Scripts of operations over three SortedList/SortedKeyList slots (l_*), three SortedDict slots (d_*), and three SortedSet slots (s_*), one per line, at most 600,000 bytes. Integers fit in [-(2^63 - 1), 2^63 - 1], positions/slices/multipliers in +-2^62, loads in [4, 2^62 - 1]. Key functions come from a fixed deterministic set. SortedSet uses an ascending-order set so iteration never depends on hashing. Per-slot sizes are capped at 70,000 and total work at 2,500,000. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/sortedcontainers/sortedlist.py", "lines": [[1, 1499], [1504, 1513], [1589, 2429], [2434, 2444]]},
+  {"path": "src/sortedcontainers/sorteddict.py", "lines": [[1, 519], [530, 545], [558, 746]]},
+  {"path": "src/sortedcontainers/sortedset.py", "lines": [[1, 661], [671, 684]]}
+ ],
+ "provenance": [
+  {"path": "src/sortedcontainers", "upstream": "src/sortedcontainers"}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

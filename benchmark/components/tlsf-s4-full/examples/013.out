@@ -1,0 +1,12 @@
+init 8176
+alloc 0 8 104
+realloc 0 freed
+realloc 1 8 64 new
+check ok
+verify 1 0 4241252465410870245
+dump fixed=1 size=8192 arena=0 fl=32
+blk 8 64 0 0 -1
+blk 80 8104 1 0 -1
+sent 8192 0 0 1 80
+sl 5 2147483648
+bin 5 31 80:8104:1

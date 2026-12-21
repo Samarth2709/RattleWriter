@@ -1,0 +1,29 @@
+stream
+stream-start 0:0:0 0:0:0 1
+error: SCANNER 0:0:0 5:0:5
+context: while scanning a quoted scalar
+problem: found unexpected end of stream
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+block-mapping-start 0:0:0 0:0:0
+key 0:0:0 0:0:0
+flow-sequence-start 0:0:0 1:0:1
+scalar 1:0:1 2:0:2 1 =a
+flow-sequence-end 2:0:2 3:0:3
+value 3:0:3 4:0:4
+scalar 5:0:5 6:0:6 1 =b
+error: SCANNER 6:0:6 6:0:6
+context: -
+problem: mapping values are not allowed in this context
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+error: SCANNER 0:0:0 0:0:0
+context: while scanning for the next token
+problem: found character that cannot start any token
+1 none 0:0:0 0:0:0
+stream
+error: READER 3 255
+problem: invalid leading UTF-8 octet
+1 none 0:0:0 0:0:0

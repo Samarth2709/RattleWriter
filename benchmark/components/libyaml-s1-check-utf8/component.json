@@ -1,0 +1,23 @@
+{
+ "id": "libyaml-s1-check-utf8",
+ "repo": "yaml/libyaml",
+ "commit": "1ebd83d894d4fc476a23977e85a2164c28aadf6b",
+ "upstream_dir": "libyaml",
+ "license": "MIT",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S1",
+ "summary": "The check libyaml applies to every string given to its API: is this byte string well-formed UTF-8, by libyaml's own rules.",
+ "domain": "Lines `check <hex>` and `prefixes <hex>`, where <hex> is an even number of lower-case hex digits or `-` for the empty string. At most 1,000,000 bytes of input, at most 2,000 bytes in the string of a `prefixes` line, and the squares of the lengths of all `prefixes` strings add up to at most 50,000,000. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/check_utf8.c", "lines": [[14, 51]]}
+ ],
+ "provenance": [
+  {"path": "src/check_utf8.c", "upstream": "src/api.c", "excerpt": true, "glue_lines": [[1, 6]]}
+ ],
+ "build": [
+  ["{cc}", "{cflags}", "-std=gnu99", "-o", "runner", "runner.c"]
+ ],
+ "run": ["./runner"],
+ "timeout_s": 5
+}

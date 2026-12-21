@@ -1,0 +1,4 @@
+sym A tristate m
+line depends on A && !B
+line depends on (A || B) && y
+dump

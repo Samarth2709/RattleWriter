@@ -1,0 +1,10 @@
+ok
+r0 2 32 + 0 00000010000000
+ok
+r0 1 32 + 0 fffffff
+ok
+r1 2 32 + 0 00003e7ffffc18
+ok
+r1 2 32 - 0 00003e7ffffc18
+ok
+r2 2 32 + 0 00003e7ffffc18

@@ -1,0 +1,6 @@
+Kconfig:1: warning: careful
+ok
+ok
+error: KconfigError Kconfig:3
+reset
+ok

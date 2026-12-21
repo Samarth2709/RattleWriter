@@ -1,0 +1,5 @@
+stream
+stream-start 0:0:0 0:0:0 1
+scalar 0:0:0 22:1:7 3 =caf\c3\a9\20\c3\a9\20next
+stream-end 23:2:0 23:2:0
+1 none 0:0:0 0:0:0

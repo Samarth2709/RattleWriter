@@ -1,0 +1,129 @@
+{
+ "id": "cachetools-s4-full",
+ "repo": "tkem/cachetools",
+ "commit": "e1d6511a04d61a819c61691965b5bbdc7511418c",
+ "upstream_dir": "cachetools",
+ "license": "MIT",
+ "language": "python",
+ "type": "stateful-engine",
+ "size": "S4",
+ "summary": "The whole cachetools package: seven bounded cache classes, key functions, the cached and cachedmethod decorators with locks, conditions and statistics, and the lru_cache look-alikes, driven by a script with controlled clocks, choices and thread identity.",
+ "domain": "An ASCII script of operations, one per line, at most 100,000 bytes and 20,000 lines. Any sequence of well-formed lines is allowed: four cache slots, four decorated functions and four objects exist from the start. Integers lie within [-2^60, 2^60] (value sizes within [-2^62, 2^62], maxsize below 2^62, clock steps within [-2^45, 2^45]), so no sum leaves signed 64 bits. Literals nest at most three deep; at most 40 `do` lines in a row and 5 stacked wrappers bound the depth of calls; at most 50,000 possible insertions, and insertions times whole-cache operations at most 500,000. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/cachetools/__init__.py",
+   "lines": [
+    [
+     28,
+     45
+    ],
+    [
+     54,
+     474
+    ],
+    [
+     478,
+     489
+    ],
+    [
+     495,
+     528
+    ],
+    [
+     533,
+     910
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/_cached.py",
+   "lines": [
+    [
+     26,
+     40
+    ],
+    [
+     55,
+     110
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/_cachedmethod.py",
+   "lines": [
+    [
+     27,
+     37
+    ],
+    [
+     50,
+     139
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/_decorator.py",
+   "lines": [
+    [
+     14,
+     239
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/_descriptor.py",
+   "lines": [
+    [
+     10,
+     70
+    ],
+    [
+     83,
+     94
+    ],
+    [
+     110,
+     110
+    ],
+    [
+     113,
+     124
+    ],
+    [
+     135,
+     165
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/keys.py",
+   "lines": [
+    [
+     6,
+     61
+    ]
+   ]
+  },
+  {
+   "path": "src/cachetools/func.py",
+   "lines": [
+    [
+     13,
+     106
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/cachetools",
+   "upstream": "src/cachetools"
+  }
+ ],
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ],
+ "timeout_s": 20
+}

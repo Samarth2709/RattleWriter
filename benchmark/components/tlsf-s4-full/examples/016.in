@@ -1,0 +1,7 @@
+init 0 1024
+alloc 0 512
+realloc 0 2000
+check
+verify
+usable 0
+usable 5

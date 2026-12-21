@@ -1,0 +1,9 @@
+ok
+ok
+trace=f0(1)
+1/1/10
+1/1/10
+trace=f0(2,x=3)
+2/2/10
+hits=1 misses=2 max=2 cur=2
+size=2 max=2 len=2 items=(1):1/1/10,(2,#,('x,3)):2/2/10

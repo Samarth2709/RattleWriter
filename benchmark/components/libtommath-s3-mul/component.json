@@ -1,0 +1,270 @@
+{
+ "id": "libtommath-s3-mul",
+ "repo": "libtom/libtommath",
+ "commit": "76f6321cda7a22f344aaa9d58977965f75f2de5f",
+ "upstream_dir": "libtommath",
+ "license": "Unlicense",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S3",
+ "summary": "Signed addition, subtraction, comparison, multiplication and squaring of arbitrary-precision integers, with the column, schoolbook, Karatsuba and unbalanced kernels.",
+ "domain": "Scripts of up to 20,000 lines and 2,000,000 bytes over 16 registers with the operations listed in README.md; Karatsuba cutoffs from 4; numbers below 4,000 28-bit digits, and a bound on the total work. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/mp_add.c"
+  },
+  {
+   "path": "src/mp_add_d.c"
+  },
+  {
+   "path": "src/mp_cmp.c"
+  },
+  {
+   "path": "src/mp_cmp_mag.c"
+  },
+  {
+   "path": "src/mp_lshd.c"
+  },
+  {
+   "path": "src/mp_mul.c",
+   "lines": [
+    [
+     6,
+     14
+    ],
+    [
+     19,
+     43
+    ],
+    [
+     47,
+     61
+    ],
+    [
+     64,
+     67
+    ]
+   ]
+  },
+  {
+   "path": "src/mp_mul_d.c",
+   "lines": [
+    [
+     6,
+     16
+    ],
+    [
+     29,
+     67
+    ]
+   ]
+  },
+  {
+   "path": "src/mp_sub.c"
+  },
+  {
+   "path": "src/mp_sub_d.c"
+  },
+  {
+   "path": "src/s_mp_add.c"
+  },
+  {
+   "path": "src/s_mp_mul.c"
+  },
+  {
+   "path": "src/s_mp_mul_balance.c"
+  },
+  {
+   "path": "src/s_mp_mul_comba.c"
+  },
+  {
+   "path": "src/s_mp_mul_karatsuba.c"
+  },
+  {
+   "path": "src/s_mp_sqr.c"
+  },
+  {
+   "path": "src/s_mp_sqr_comba.c"
+  },
+  {
+   "path": "src/s_mp_sqr_karatsuba.c"
+  },
+  {
+   "path": "src/s_mp_sub.c"
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/tommath.h",
+   "upstream": "tommath.h"
+  },
+  {
+   "path": "src/tommath_private.h",
+   "upstream": "tommath_private.h"
+  },
+  {
+   "path": "src/tommath_cutoffs.h",
+   "upstream": "tommath_cutoffs.h"
+  },
+  {
+   "path": "src/mp_abs.c",
+   "upstream": "mp_abs.c"
+  },
+  {
+   "path": "src/mp_add.c",
+   "upstream": "mp_add.c"
+  },
+  {
+   "path": "src/mp_add_d.c",
+   "upstream": "mp_add_d.c"
+  },
+  {
+   "path": "src/mp_clamp.c",
+   "upstream": "mp_clamp.c"
+  },
+  {
+   "path": "src/mp_clear.c",
+   "upstream": "mp_clear.c"
+  },
+  {
+   "path": "src/mp_clear_multi.c",
+   "upstream": "mp_clear_multi.c"
+  },
+  {
+   "path": "src/mp_cmp.c",
+   "upstream": "mp_cmp.c"
+  },
+  {
+   "path": "src/mp_cmp_d.c",
+   "upstream": "mp_cmp_d.c"
+  },
+  {
+   "path": "src/mp_cmp_mag.c",
+   "upstream": "mp_cmp_mag.c"
+  },
+  {
+   "path": "src/mp_copy.c",
+   "upstream": "mp_copy.c"
+  },
+  {
+   "path": "src/mp_cutoffs.c",
+   "upstream": "mp_cutoffs.c"
+  },
+  {
+   "path": "src/mp_exch.c",
+   "upstream": "mp_exch.c"
+  },
+  {
+   "path": "src/mp_grow.c",
+   "upstream": "mp_grow.c"
+  },
+  {
+   "path": "src/mp_init.c",
+   "upstream": "mp_init.c"
+  },
+  {
+   "path": "src/mp_init_multi.c",
+   "upstream": "mp_init_multi.c"
+  },
+  {
+   "path": "src/mp_init_size.c",
+   "upstream": "mp_init_size.c"
+  },
+  {
+   "path": "src/mp_lshd.c",
+   "upstream": "mp_lshd.c"
+  },
+  {
+   "path": "src/mp_mul.c",
+   "upstream": "mp_mul.c"
+  },
+  {
+   "path": "src/mp_mul_d.c",
+   "upstream": "mp_mul_d.c"
+  },
+  {
+   "path": "src/mp_neg.c",
+   "upstream": "mp_neg.c"
+  },
+  {
+   "path": "src/mp_sub.c",
+   "upstream": "mp_sub.c"
+  },
+  {
+   "path": "src/mp_sub_d.c",
+   "upstream": "mp_sub_d.c"
+  },
+  {
+   "path": "src/mp_zero.c",
+   "upstream": "mp_zero.c"
+  },
+  {
+   "path": "src/s_mp_add.c",
+   "upstream": "s_mp_add.c"
+  },
+  {
+   "path": "src/s_mp_copy_digs.c",
+   "upstream": "s_mp_copy_digs.c"
+  },
+  {
+   "path": "src/s_mp_mul.c",
+   "upstream": "s_mp_mul.c"
+  },
+  {
+   "path": "src/s_mp_mul_balance.c",
+   "upstream": "s_mp_mul_balance.c"
+  },
+  {
+   "path": "src/s_mp_mul_comba.c",
+   "upstream": "s_mp_mul_comba.c"
+  },
+  {
+   "path": "src/s_mp_mul_karatsuba.c",
+   "upstream": "s_mp_mul_karatsuba.c"
+  },
+  {
+   "path": "src/s_mp_sqr.c",
+   "upstream": "s_mp_sqr.c"
+  },
+  {
+   "path": "src/s_mp_sqr_comba.c",
+   "upstream": "s_mp_sqr_comba.c"
+  },
+  {
+   "path": "src/s_mp_sqr_karatsuba.c",
+   "upstream": "s_mp_sqr_karatsuba.c"
+  },
+  {
+   "path": "src/s_mp_sub.c",
+   "upstream": "s_mp_sub.c"
+  },
+  {
+   "path": "src/s_mp_zero_digs.c",
+   "upstream": "s_mp_zero_digs.c"
+  },
+  {
+   "path": "src/tommath_class.h",
+   "upstream": null,
+   "reason": "feature selection: lists the functions this component compiles, in place of upstream's generated dependency header"
+  }
+ ],
+ "build": [
+  [
+   "{cc}",
+   "{cflags}",
+   "-std=gnu11",
+   "-DMP_32BIT",
+   "-DMP_MALLOC=rw_malloc",
+   "-DMP_REALLOC=rw_realloc",
+   "-DMP_CALLOC=rw_calloc",
+   "-DMP_FREE=rw_free",
+   "-o",
+   "runner",
+   "runner.c"
+  ]
+ ],
+ "run": [
+  "./runner"
+ ],
+ "timeout_s": 5
+}

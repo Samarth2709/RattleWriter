@@ -1,0 +1,24 @@
+ok
+tokens DEPENDS ON sym:"A" AND NOT sym:"B" end
+dep (AND sym:"A" (NOT sym:"B"))
+  str "A && !B"
+  named "<A> && !<B>"
+  value 1
+  items sym:"A" sym:"B"
+  needs sym:"A"
+  and sym:"A" ; (NOT sym:"B")
+  or (AND sym:"A" (NOT sym:"B"))
+tokens DEPENDS ON OPEN_PAREN sym:"A" OR sym:"B" CLOSE_PAREN AND const:"y" end
+dep (AND (OR sym:"A" sym:"B") const:"y")
+  str "(A || B) && y"
+  named "(<A> || <B>) && <y>"
+  value 1
+  items sym:"A" sym:"B" const:"y"
+  needs const:"y"
+  and (OR sym:"A" sym:"B") ; const:"y"
+  or (AND (OR sym:"A" sym:"B") const:"y")
+syms "MODULES" "A" "B"
+consts "n" "m" "y"
+env 
+both (AND (AND sym:"A" (NOT sym:"B")) (AND (OR sym:"A" sym:"B") const:"y"))
+either (OR (AND sym:"A" (NOT sym:"B")) (AND (OR sym:"A" sym:"B") const:"y"))

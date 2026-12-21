@@ -1,0 +1,5 @@
+ok
+key=none order=[3,1,2] items=[1:10,2:20,3:30] list={type=SL len=3 load=1000 offset=0 index=[] maxes=[3] lists=[1,2,3]}
+20
+1:10
+SortedDict({1: 10, 2: 20, 3: 30})

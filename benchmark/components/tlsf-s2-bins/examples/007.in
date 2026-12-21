@@ -1,0 +1,6 @@
+ins 0 64 1
+ins 1 128 1
+reset
+dump
+ins 0 64 1
+dump

@@ -1,0 +1,10 @@
+new players=5 stacks=27,200,200,18,24
+raise 12
+raise 18
+raise 24
+raise 27
+call
+can raise
+raise 60
+call
+dump

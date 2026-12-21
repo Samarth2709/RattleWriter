@@ -1,0 +1,4 @@
+key f0 1 'a N b=2 a=T
+key f0
+wrap f1 typedkey none plain
+key f1 1 'a N b=2 a=T

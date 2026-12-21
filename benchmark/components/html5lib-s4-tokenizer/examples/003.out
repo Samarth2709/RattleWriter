@@ -1,0 +1,5 @@
+1:18 Comment " a comment "
+1:26 ParseError unexpected-char-in-comment
+1:29 ParseError unexpected-bang-after-double-dash-in-comment
+1:30 Comment " -- "
+1:30 end errors=0

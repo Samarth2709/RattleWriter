@@ -1,0 +1,4 @@
+1:9 ParseError duplicate-attribute
+1:16 ParseError unexpected-character-after-attribute-value
+1:20 StartTag "a" "b"="1" "c"="3" "d"="4"
+1:20 end errors=0

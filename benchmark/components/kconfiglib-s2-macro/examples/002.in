@@ -1,0 +1,6 @@
+let a = 1
+let now := $(a)
+let later = $(a)
+let a = 2
+value now
+value later

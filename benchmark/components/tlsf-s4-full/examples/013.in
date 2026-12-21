@@ -1,0 +1,7 @@
+init 0 8192
+alloc 0 100
+realloc 0 0
+realloc 1 64
+check
+verify
+dump

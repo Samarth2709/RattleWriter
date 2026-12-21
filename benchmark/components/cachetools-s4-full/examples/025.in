@@ -1,0 +1,5 @@
+misuse nocache
+misuse slots
+rename a a
+rename a b
+call B.a 5

@@ -1,0 +1,10 @@
+stream
+stream-start 0:0:0 0:0:0 2
+block-mapping-start 0:0:0 0:0:0
+key 0:0:0 0:0:0
+scalar 0:0:0 1:0:1 1 =a
+value 1:0:1 2:0:2
+scalar 3:0:3 4:0:4 1 =b
+block-end 4:1:0 4:1:0
+stream-end 4:1:0 4:1:0
+1 none 0:0:0 0:0:0

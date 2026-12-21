@@ -1,0 +1,6 @@
+set 0 fffffff
+addd 0 1 0
+subd 0 1 0
+muld 0 1000 1
+neg 1 1
+abs 1 2

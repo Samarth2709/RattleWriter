@@ -1,0 +1,9 @@
+d_new 0 none pairs [-3:35,-3:-41,-9:-42,8:-18,-5:-49,10:39,8:33,-4:9]
+d_reset 0 4
+s_new 0 none [6,8,5,-3,-10,-10,7,10,-2,-4]
+s_reset 0 4
+d_set 0 -3 7
+d_dump 0
+s_add 0 7
+s_discard 0 9
+s_dump 0

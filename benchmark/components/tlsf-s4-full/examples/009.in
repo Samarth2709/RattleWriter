@@ -1,0 +1,7 @@
+dyn
+setcap 4096
+alloc 0 2000
+alloc 1 3000
+check
+stats
+free 0

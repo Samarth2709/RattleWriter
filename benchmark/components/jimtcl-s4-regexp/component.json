@@ -1,0 +1,29 @@
+{
+ "id": "jimtcl-s4-regexp",
+ "repo": "msteveb/jimtcl",
+ "commit": "6c4d3293f477eb2b8b7d147fc092dca7db0832fd",
+ "upstream_dir": "jimtcl",
+ "license": "BSD-2-Clause",
+ "language": "c",
+ "type": "rule-engine",
+ "size": "S4",
+ "summary": "Jim Tcl's built-in UTF-8 regular expression compiler and matcher (jim_regcomp, jim_regexec, jim_regerror, jim_regfree).",
+ "domain": "Zero or more newline-terminated commands: 'm <cflags> <eflags> <nmatch> <pat-hex> <str-hex>', 'a <cflags> <eflags> <pat-hex> <str-hex>', and 'e <errcode> <bufsize>'. Valid UTF-8 without NUL bytes, valid flag bitmasks, 1 <= nmatch <= 101, at most 250 nested parentheses, bounded backtracking work, no group repeated without limit whose body can match nothing, no backslash before non-ASCII, no \\U of 80000000 or more, counts of at most 9 digits without a minus sign, at most 1,000,000 bytes. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/jimregexp.c", "lines": [[57, 1775], [1929, 1972]]},
+  {"path": "src/utf8.c", "lines": [[46, 61], [80, 87], [110, 148], [166, 191]]}
+ ],
+ "provenance": [
+  {"path": "src/jimregexp.c", "upstream": "jimregexp.c"},
+  {"path": "src/jimregexp.h", "upstream": "jimregexp.h"},
+  {"path": "src/utf8.c", "upstream": "utf8.c"},
+  {"path": "src/utf8.h", "upstream": "utf8.h"},
+  {"path": "src/jim-config.h", "upstream": null, "reason": "Minimal pinned configuration header enabling JIM_UTF8 and USE_UTF8 without running autosetup."},
+  {"path": "src/jimautoconf.h", "upstream": null, "reason": "Minimal pinned configuration header enabling JIM_REGEXP, JIM_UTF8, and USE_UTF8 without running autosetup."},
+  {"path": "src/jim.h", "upstream": null, "reason": "Minimal shim providing UCHAR(c) from jim.h so jimregexp.c compiles standalone."},
+  {"path": "src/_unicode_mapping.c", "upstream": null, "reason": "Unicode case-mapping tables generated deterministically from upstream UnicodeData.txt using upstream parse-unidata.tcl."}
+ ],
+ "build": [["{cc}", "{cflags}", "-std=gnu99", "-Isrc", "-o", "runner", "runner.c", "src/jimregexp.c", "src/utf8.c"]],
+ "run": ["./runner"],
+ "timeout_s": 5
+}

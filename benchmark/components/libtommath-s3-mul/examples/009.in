@@ -1,0 +1,6 @@
+set 0 -9
+cmpd 0 9
+abs 0 0
+cmpd 0 9
+cmpd 0 8
+lshd 0 2

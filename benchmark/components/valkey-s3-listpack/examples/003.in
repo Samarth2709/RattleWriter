@@ -1,0 +1,4 @@
+lp append 6161 2
+lp prepend 6262 1
+lp info
+lp dump

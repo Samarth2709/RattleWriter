@@ -1,0 +1,14 @@
+1:2 Characters "a "
+1:6 Characters "<"
+1:7 SpaceCharacters " "
+1:9 Characters "b "
+1:14 Characters "&"
+1:19 Characters "&"
+1:20 SpaceCharacters " "
+1:22 Characters "c "
+1:28 Characters "\u{a9}"
+1:29 SpaceCharacters " "
+1:35 Characters "A"
+1:39 ParseError numeric-entity-without-semicolon
+1:39 Characters "B"
+1:39 end errors=0

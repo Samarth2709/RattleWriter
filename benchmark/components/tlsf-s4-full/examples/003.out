@@ -1,0 +1,7 @@
+init 8176
+alloc 0 8 512
+free 0 ok
+calloc 0 8 56 1
+check ok
+verify 1 0 15033720782765787725
+stats 0 8112 8064 56 2 1 24

@@ -1,0 +1,10 @@
+bytes
+insert 0 61 1
+insert 0 6162 2
+clone 0 1
+insert 1 62 3
+into 0 1
+len 0
+iter 1
+clear 1
+len 1

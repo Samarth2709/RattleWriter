@@ -1,0 +1,7 @@
+new players=3 blinds=0:1,1:2,-1:-2 full=1
+call
+call
+call
+fold
+dealable 3
+dealable 60

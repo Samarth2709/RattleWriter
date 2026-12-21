@@ -1,0 +1,27 @@
+tokens DEPENDS ON sym:"A" OR sym:"B" AND sym:"C" end
+dep (OR sym:"A" (AND sym:"B" sym:"C"))
+  str "A || (B && C)"
+  named "<A> || (<B> && <C>)"
+  value 0
+  items sym:"A" sym:"B" sym:"C"
+  needs 
+  and (OR sym:"A" (AND sym:"B" sym:"C"))
+  or sym:"A" ; (AND sym:"B" sym:"C")
+tokens DEPENDS ON sym:"A" AND sym:"B" OR sym:"C" end
+dep (OR (AND sym:"A" sym:"B") sym:"C")
+  str "(A && B) || C"
+  named "(<A> && <B>) || <C>"
+  value 0
+  items sym:"A" sym:"B" sym:"C"
+  needs 
+  and (OR (AND sym:"A" sym:"B") sym:"C")
+  or (AND sym:"A" sym:"B") ; sym:"C"
+tokens IF NOT OPEN_PAREN sym:"A" AND sym:"B" CLOSE_PAREN OR NOT sym:"C" end
+if (OR (NOT (AND sym:"A" sym:"B")) (NOT sym:"C"))
+  str "!(A && B) || !C"
+  named "!(<A> && <B>) || !<C>"
+  value 2
+  items sym:"A" sym:"B" sym:"C"
+  needs 
+  and (OR (NOT (AND sym:"A" sym:"B")) (NOT sym:"C"))
+  or (NOT (AND sym:"A" sym:"B")) ; (NOT sym:"C")

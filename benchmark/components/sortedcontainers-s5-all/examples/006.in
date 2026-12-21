@@ -1,0 +1,4 @@
+d_new 0 none pairs [1:10,2:20,3:30]
+d_new 1 none pairs [2:20,3:35,4:40]
+d_vsetop 0 keys and 1
+d_vsetop 0 items and 1

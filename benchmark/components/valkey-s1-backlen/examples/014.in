@@ -1,0 +1,7 @@
+write 1
+write 200
+write 20000
+size 3000000
+read 12 200
+read 16383 0
+read 16383 127

@@ -1,0 +1,6 @@
+error: ParseError 2 EOF ""
+error: ParseError 2 UNQUOTED_IDENTIFIER "b"
+error: IncompleteExpressionError 2 - null
+error: EmptyExpressionError
+error: LexerError 0 "'x"
+error: LexerError 2 "="

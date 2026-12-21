@@ -1,0 +1,8 @@
+ins 5 512 1
+ins 5 1024 3
+dump fl 8
+sl 3 1
+bin 3 0 5:1024:3:1
+rem 5 ok
+rem 5 empty
+dump fl 0

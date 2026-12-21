@@ -84,7 +84,7 @@ def collect(pid, r, timeout, limit):
             if resident_mb(pid) > MAX_MEMORY_MB:
                 status = MEMORY
                 break
-        if not select.select([r], [], [], min(timeout, look) - now)[0]:
+        if not select.select([r], [], [], max(0.0, min(timeout, look) - now))[0]:
             continue
         chunk = os.read(r, 1 << 16)
         if not chunk:

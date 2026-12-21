@@ -1,0 +1,4 @@
+lp estimate 100 10
+lp safe 100
+lp appendint 100 10
+lp info

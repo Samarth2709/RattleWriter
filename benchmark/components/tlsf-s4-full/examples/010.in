@@ -1,0 +1,8 @@
+dyn
+alloc 0 128
+alloc 1 256
+refuse_shrink 1
+free 1
+check
+dump
+free 0

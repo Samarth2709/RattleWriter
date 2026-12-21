@@ -1,0 +1,5 @@
+cut 4 4 350 400
+set 0 b25c0aea94fb7dc47fdd800e38b7ea8c9984f8634bc27b13186eded3eb5bb6a
+set 1 96b763fd7dadca3cb11db2f38231a4aba81cd4c05281cd1023ed86ed6071bbb
+mul 0 1 2
+mul 0 0 3

@@ -1,0 +1,26 @@
+{
+ "id": "jmespath-s4-search",
+ "repo": "jmespath/jmespath.py",
+ "commit": "2812594e69d43098ef60f81f4efc404c071b0418",
+ "upstream_dir": "jmespath",
+ "license": "MIT",
+ "language": "python",
+ "type": "rule-engine",
+ "size": "S4",
+ "summary": "The whole JMESPath engine: parses query expressions, evaluates them on JSON documents with 25 built-in functions, and reports typed errors.",
+ "domain": "UTF-8 text of at most 1,000,000 bytes. Each non-empty line is `data <JSON>`, `show`, `cache`, `purge`, or one JSON string holding an expression, well-formed or not. All numbers are integers in signed 64 bits, and so are all sums. No fractions, exponents, NaN or Infinity, no `avg`, and no string for `to_number` that Python reads as a float. JSON nests at most 500 deep and the nesting weight of an expression is at most 500. No unpaired surrogates. Later arguments of `merge`, the use of expression references as values, and the size of intermediate results are limited by rules given in the README. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/jmespath/__init__.py", "lines": [[10, 12]]},
+  {"path": "src/jmespath/ast.py"},
+  {"path": "src/jmespath/compat.py", "lines": [[6, 7], [17, 19]]},
+  {"path": "src/jmespath/exceptions.py", "lines": [[14, 16], [33, 37], [50, 51], [67, 70], [101, 106]]},
+  {"path": "src/jmespath/functions.py", "lines": [[10, 14], [16, 16], [18, 18], [22, 167], [175, 362]]},
+  {"path": "src/jmespath/lexer.py"},
+  {"path": "src/jmespath/parser.py", "lines": [[35, 90], [102, 517]]},
+  {"path": "src/jmespath/visitor.py", "lines": [[8, 94], [100, 118], [120, 120], [123, 123], [128, 304]]}
+ ],
+ "provenance": [{"path": "src/jmespath", "upstream": "jmespath"}],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 10
+}

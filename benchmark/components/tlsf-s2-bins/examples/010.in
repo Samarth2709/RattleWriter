@@ -1,0 +1,7 @@
+ins 0 24 1
+ins 1 248 1
+ins 2 256 1
+take 24
+take 248
+take 256
+dump

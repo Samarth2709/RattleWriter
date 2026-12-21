@@ -1,0 +1,36 @@
+{
+ "id": "kconfiglib-s1-expr-value",
+ "repo": "zephyrproject-rtos/Kconfiglib",
+ "commit": "b8535af53f0650a69e52db4bf8585c09d55852e7",
+ "upstream_dir": "kconfiglib",
+ "license": "ISC",
+ "language": "python",
+ "type": "rule-engine",
+ "size": "S1",
+ "summary": "Evaluates a Kconfig expression (and, or, not, six comparisons over typed symbols) to n, m or y.",
+ "domain": "A script of at most 200,000 bytes of UTF-8 text with `sym` and `eval` lines (README.md has the format). Symbol values are at most 2,000 characters from printable ASCII, tab and four fixed non-ASCII characters; a value that int() accepts in the base of its type has a magnitude below 2^62. Expressions use symbols defined earlier in the script and nest at most 1,000 deep. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/expr_value.py",
+   "lines": [
+    [2, 61]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/expr_value.py",
+   "upstream": "kconfiglib.py",
+   "excerpt": true,
+   "glue_lines": [
+    [1, 1]
+   ]
+  }
+ ],
+ "timeout_s": 5,
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ]
+}

@@ -1,0 +1,9 @@
+bytes
+insert 0 666f6f 1
+insert 0 666f6f626172 2
+longest 0 666f6f6261
+lcp 0 666f6f6261
+prefixes 0 666f6f626172
+prefix 0 666f
+get 0 666f
+has 0 666f6f

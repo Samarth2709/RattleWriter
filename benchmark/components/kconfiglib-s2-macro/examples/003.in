@@ -1,0 +1,4 @@
+let pair = <$(1),$(2)>
+call pair,x,y
+call pair,x
+whole $(pair,a (b,c) d,e)

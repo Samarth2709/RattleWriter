@@ -1,0 +1,7 @@
+lp appendint 10 6
+srand 12345
+lp randompair 1 1
+lp randomentries 4 0
+lp randompairs 2 1
+lp randomunique 2 1
+lp randomnext 2 0

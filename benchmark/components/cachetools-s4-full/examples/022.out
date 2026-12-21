@@ -1,0 +1,9 @@
+ok
+maxsize=128 typed=0
+events=1040 last=130/129/10
+trace=+Lf0 -Lf0
+hits=0 misses=130 max=128 cur=128
+trace=+Lf0 -Lf0
+ok
+trace=+Lf0 -Lf0
+hits=0 misses=0 max=128 cur=0

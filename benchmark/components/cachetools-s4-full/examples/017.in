@@ -1,0 +1,8 @@
+new lru 4 - - unsized raise
+class default none info
+call @0.a 1
+call @0.a 1
+call @1.a 1
+info @0.a
+info @1.a
+state

@@ -24,6 +24,10 @@ NAMES = {
     "bisect_left": "bisect_right", "bisect_right": "bisect_left",
 }
 CALL_NAMES = {"min", "max", "MIN", "MAX", "any", "all", "bisect_left", "bisect_right"}
+RUST_METHODS = {  # method calls only: `.is_ge()`
+    "is_lt": "is_le", "is_le": "is_lt", "is_gt": "is_ge", "is_ge": "is_gt", "is_some": "is_none", "is_none": "is_some",
+    "is_ok": "is_err", "is_err": "is_ok", "eq": "ne", "ne": "eq", "first": "last", "last": "first", "take_while": "skip_while",
+}
 
 
 def find(src, lang):
@@ -403,6 +407,8 @@ def _clike(src, lang):
                 add(i, t, NAMES[t])
             elif t in CALL_NAMES and after == "(" and t not in ("any", "all"):
                 add(i, t, NAMES[t])
+        elif lang == "rust" and t in RUST_METHODS and prev_tok == "." and after == "(":
+            add(i, t, RUST_METHODS[t])
         elif t == "!" and not (lang == "rust" and re.match(r"\w", before or " ")):
             add(i, t, " ")
         elif t == "~":

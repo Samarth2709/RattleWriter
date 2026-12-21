@@ -1,0 +1,10 @@
+init 0 16384
+alloc 0 512
+alloc 1 256
+alloc 2 512
+alloc 3 128
+free 0
+free 2
+realloc 1 1100
+check
+dump

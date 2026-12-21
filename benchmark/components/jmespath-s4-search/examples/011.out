@@ -1,0 +1,5 @@
+"a"
+"b"
+["a","b"]
+[{"k":2,"v":"a"},{"k":1,"v":"b"}]
+error: JMESPathTypeError sort_by null string,number {"k":2,"v":"a"}

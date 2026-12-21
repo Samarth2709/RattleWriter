@@ -1,0 +1,7 @@
+new lru 4 - - unsized raise
+wrap f0 default none plain
+do call f0 2
+do ret 5/1/0
+do ret 6/1/0
+call f0 1
+state

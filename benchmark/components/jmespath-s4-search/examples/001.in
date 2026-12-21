@@ -1,0 +1,5 @@
+data {"people":[{"name":"Ann","age":31},{"name":"Bob","age":25},{"name":"Cy","age":40,"tags":["x","y"]}]}
+"people[?age > `30`].name"
+"people[*].tags[]"
+"sort_by(people, &age)[0].name"
+"people[1].{n: name, a: age}"

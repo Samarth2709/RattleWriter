@@ -1,0 +1,8 @@
+fwrap f0 lru 2 typed -
+params f0
+call f0 1
+call f0 T
+call f0 1
+info f0
+take f0
+state

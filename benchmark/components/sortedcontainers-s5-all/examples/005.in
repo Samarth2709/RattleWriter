@@ -1,0 +1,4 @@
+d_fromkeys 0 [3,1,2] 99
+d_setdefault 0 4 40
+d_pop 0 9 -1
+d_dump 0

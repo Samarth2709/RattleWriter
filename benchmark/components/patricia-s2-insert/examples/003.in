@@ -1,0 +1,7 @@
+bytes
+insert 616263 10
+dump
+insert 616264 -20
+dump
+insert - 30
+dump

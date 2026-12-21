@@ -1,0 +1,4 @@
+ins 0 4096 1
+take 0
+take 1
+dump

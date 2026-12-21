@@ -1,0 +1,23 @@
+tokens DEPENDS ON sym:"A" IF sym:"B" end
+dep (OR (NOT sym:"B") sym:"A")
+  str "!B || A"
+  named "!<B> || <A>"
+  value 2
+  items sym:"A" sym:"B"
+  needs 
+  and (OR (NOT sym:"B") sym:"A")
+  or (NOT sym:"B") ; sym:"A"
+tokens DEPENDS ON const:"y" IF sym:"A" end
+dep const:"y"
+  str "y"
+  named "<y>"
+  value 2
+  items const:"y"
+  needs const:"y"
+  and const:"y"
+  or const:"y"
+syms "MODULES" "A" "B"
+consts "n" "m" "y"
+env 
+both (OR (NOT sym:"B") sym:"A")
+either const:"y"

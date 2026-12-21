@@ -1,0 +1,7 @@
+new lru 4 - - unsized raise
+class hashkey lock plain
+call @2.a 1
+call s2.a 1
+call B.a @2 2
+call B.a this=@2
+state

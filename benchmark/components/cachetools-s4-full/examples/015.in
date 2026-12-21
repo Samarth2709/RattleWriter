@@ -1,0 +1,6 @@
+new lru 4 - - unsized raise
+wrap f0 default cond info
+do thread 1
+do call f0 1
+do thread 0
+call f0 1

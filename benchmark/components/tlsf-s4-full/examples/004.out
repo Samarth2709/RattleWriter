@@ -1,0 +1,12 @@
+init 4080
+alloc 0 8 1008
+append 4088
+alloc 1 1024 3008
+check ok
+stats 0 4144 4096 4016 3 1 32
+reset
+dump fixed=1 size=8192 arena=0 fl=32
+blk 8 8176 1 0 -1
+sent 8192 0 0 1 8
+sl 5 2147483648
+bin 5 31 8:8176:1

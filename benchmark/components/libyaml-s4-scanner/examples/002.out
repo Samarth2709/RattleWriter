@@ -1,0 +1,12 @@
+stream
+stream-start 0:0:0 0:0:0 1
+block-sequence-start 0:0:0 0:0:0
+block-entry 0:0:0 1:0:1
+scalar 2:0:2 5:0:5 1 =one
+block-entry 6:1:0 7:1:1
+scalar 8:1:2 13:1:7 2 =two
+block-entry 14:2:0 15:2:1
+scalar 16:2:2 25:2:11 3 =three\0a
+block-end 26:3:0 26:3:0
+stream-end 26:3:0 26:3:0
+1 none 0:0:0 0:0:0

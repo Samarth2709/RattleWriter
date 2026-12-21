@@ -1,0 +1,6 @@
+new lru 4 - - sized raise
+wrap f0 hashkey cond plain
+call f0 3
+call f0 5
+call f0 -1
+state

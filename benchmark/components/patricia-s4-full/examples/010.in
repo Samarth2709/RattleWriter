@@ -1,0 +1,8 @@
+bytes
+insert 0 - 1
+insert 0 6162 2
+split 0 - 1
+dump 0
+dump 1
+iter 1
+get 1 -

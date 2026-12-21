@@ -1,0 +1,4 @@
+1:2 ParseError expected-dashes-or-doctype
+1:17 Comment "[CDATA[x < y]]"
+1:18 Characters "z"
+1:18 end errors=0

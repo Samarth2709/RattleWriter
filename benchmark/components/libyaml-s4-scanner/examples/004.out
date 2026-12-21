@@ -1,0 +1,14 @@
+stream
+stream-start 0:0:0 0:0:0 1
+block-mapping-start 0:0:0 0:0:0
+key 0:0:0 0:0:0
+scalar 0:0:0 3:0:3 1 =key
+value 3:0:3 4:0:4
+scalar 5:0:5 24:3:0 4 =literal\0atext\0a
+key 24:3:0 24:3:0
+scalar 24:3:0 28:3:4 1 =next
+value 28:3:4 29:3:5
+scalar 30:3:6 49:6:0 5 =folded\20text
+block-end 49:6:0 49:6:0
+stream-end 49:6:0 49:6:0
+1 none 0:0:0 0:0:0

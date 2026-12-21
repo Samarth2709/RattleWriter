@@ -1,0 +1,5 @@
+lp appendint 1 2
+lp use 1
+lp appendint 7 2
+lp merge 0 1
+lp dump

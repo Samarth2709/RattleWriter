@@ -1,0 +1,19 @@
+init 65520
+aalloc 0 64 104 1
+aalloc 1 4096 200 1
+usable 0 104
+usable 1 200
+check ok
+dump fixed=1 size=65536 arena=0 fl=273
+blk 8 48 1 0 -1
+blk 64 104 0 1 8
+blk 176 3912 1 0 -1
+blk 4096 200 0 1 176
+blk 4304 61224 1 0 -1
+sent 65536 0 0 1 4304
+sl 0 64
+sl 4 536870912
+sl 8 134217728
+bin 0 6 8:48:1
+bin 4 29 176:3912:1
+bin 8 27 4304:61224:1

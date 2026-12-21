@@ -1,0 +1,7 @@
+new lru 2 - - unsized raise
+wrap f0 typedkey lock info
+call f0 1
+call f0 T
+call f0 1
+info f0
+state

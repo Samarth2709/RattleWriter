@@ -1,0 +1,6 @@
+init 1 4096
+alloc 0 64
+aalloc 1 128 64
+check
+verify
+dump

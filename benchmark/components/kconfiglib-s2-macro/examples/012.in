@@ -1,0 +1,4 @@
+let v = suffix
+let pre-$(v) = 5
+dump
+let x y = 5

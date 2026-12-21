@@ -1,0 +1,19 @@
+init 16368
+alloc 0 8 512
+alloc 1 528 256
+alloc 2 792 512
+alloc 3 1312 128
+free 0 ok
+free 2 ok
+realloc 1 8 1104 1
+check ok
+dump fixed=1 size=16384 arena=0 fl=65
+blk 8 1104 0 0 -1
+blk 1120 184 1 0 -1
+blk 1312 128 0 1 1120
+blk 1448 14928 1 0 -1
+sent 16384 0 0 1 1448
+sl 0 8388608
+sl 6 67108864
+bin 0 23 1120:184:1
+bin 6 26 1448:14928:1

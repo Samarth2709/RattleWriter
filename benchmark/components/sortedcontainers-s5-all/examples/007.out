@@ -1,0 +1,5 @@
+ok
+ok
+ok
+key=none order=[1,4,2] items=[1:10,2:20,4:40] list={type=SL len=3 load=1000 offset=0 index=[] maxes=[4] lists=[1,2,4]}
+key=none order=[1,2,3] items=[1:10,2:99,3:30] list={type=SL len=3 load=1000 offset=0 index=[] maxes=[3] lists=[1,2,3]}

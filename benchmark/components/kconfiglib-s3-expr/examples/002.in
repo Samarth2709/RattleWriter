@@ -1,0 +1,3 @@
+line depends on A || B && C
+line depends on A && B || C
+line if !(A && B) || !C

@@ -1,0 +1,7 @@
+new dict
+class typedmethodkey none info
+key @0.a 1 b=T a='x
+bind @0 1
+call @0.a 1
+use 1
+state

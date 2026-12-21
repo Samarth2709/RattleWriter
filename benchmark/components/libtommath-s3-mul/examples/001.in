@@ -1,0 +1,6 @@
+set 0 ab54a98ceb1f0ad2
+set 1 -3ade68b1
+add 0 1 2
+sub 0 1 3
+mul 0 1 4
+cmp 0 1

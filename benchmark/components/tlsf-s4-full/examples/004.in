@@ -1,0 +1,8 @@
+init 0 4096
+alloc 0 1000
+append 4096 4096
+alloc 1 3000
+check
+stats
+reset
+dump

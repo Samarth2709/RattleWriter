@@ -1,0 +1,7 @@
+tokens SOURCE text:"arch/x86/Kconfig" end
+string "arch/x86/Kconfig"
+tokens SOURCE text:"arch/x86/Kconfig" end
+string "arch/x86/Kconfig"
+Kconfig:3: warning: style: quotes recommended around 'Unquoted' in 'menu Unquoted'
+tokens MENU text:"Unquoted" end
+string "Unquoted"

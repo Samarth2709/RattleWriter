@@ -1,0 +1,6 @@
+ok
+ok
+trace=+Cf0 -Cf0 f0(1) +Cf0 -Cf0 f0(1) [2/1/10] +Cf0 -Cf0 +Cf0 notify -Cf0
+1/1/10
+trace=+Cf0 -Cf0
+hits=0 misses=2 max=4 cur=1

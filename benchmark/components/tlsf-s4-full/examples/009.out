@@ -1,0 +1,10 @@
+dyn
+setcap 4096
+resize 2032 ok
+alloc 0 8 2016
+resize 5048 fail
+alloc 1 null
+check ok
+stats 0 0 0 2016 1 0 16
+resize 0 ok
+free 0 ok

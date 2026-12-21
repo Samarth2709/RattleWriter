@@ -1,0 +1,7 @@
+stream
+stream-start 0:0:0 0:0:0 3
+flow-sequence-start 0:0:0 1:0:1
+scalar 1:0:1 2:0:2 1 =a
+flow-sequence-end 2:0:2 3:0:3
+stream-end 3:1:0 3:1:0
+1 none 0:0:0 0:0:0

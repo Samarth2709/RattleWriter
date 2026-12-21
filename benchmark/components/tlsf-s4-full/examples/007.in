@@ -1,0 +1,7 @@
+init 0 1056
+stats
+alloc 0 1024
+check
+stats
+free 0
+stats

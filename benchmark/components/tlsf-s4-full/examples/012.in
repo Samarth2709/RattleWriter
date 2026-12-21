@@ -1,0 +1,7 @@
+init 0 4096
+aalloc 0 0 64
+aalloc 0 3 64
+aalloc 0 16 0
+usable 0
+check
+edge_nulls

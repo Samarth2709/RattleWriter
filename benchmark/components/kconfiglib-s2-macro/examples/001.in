@@ -1,0 +1,6 @@
+let name = world
+let greeting = hello $(name)
+value greeting
+let name = moon
+value greeting
+dump

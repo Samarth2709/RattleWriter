@@ -1,0 +1,8 @@
+fwrap f0 ttl none default 5/manual
+params f0
+call f0 1
+take f0
+tick 5
+call f0 1
+info f0
+state

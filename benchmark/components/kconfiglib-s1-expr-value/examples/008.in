@@ -1,0 +1,4 @@
+sym A hex 
+sym B int 0
+eval = A B
+eval < A B

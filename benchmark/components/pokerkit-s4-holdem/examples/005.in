@@ -1,0 +1,6 @@
+new players=1
+new stacks=0
+new blinds=0
+call
+new players=3 blinds=0 antes=1 trim=0
+ante

@@ -1,0 +1,50 @@
+# hand
+blind 0 1; blind 1 2; hole 0 2c 0; hole 1 2d 0; hole 2 2h 0; hole 3 2s 0; hole 4 3c 0; hole 0 3d 0; hole 1 3h 0; hole 2 3s 0; hole 3 4c 0; hole 4 4d 0
+on=1 street=0 turn=2 queue=2,3,4,0,1 call=2 min=4 pot=7 max=200 live=11111 bets=1,2,0,0,0 stacks=26,198,200,18,24 total=3 pots=.
+raise 2 12
+on=1 street=0 turn=3 queue=3,4,0,1 call=12 min=18 pot=18 max=18 live=11111 bets=1,2,12,0,0 stacks=26,198,188,18,24 total=15 pots=.
+raise 3 18
+on=1 street=0 turn=4 queue=4,0,1,2 call=18 min=24 pot=24 max=24 live=11111 bets=1,2,12,18,0 stacks=26,198,188,0,24 total=33 pots=.
+raise 4 24
+on=1 street=0 turn=0 queue=0,1,2 call=23 min=27 pot=27 max=27 live=11111 bets=1,2,12,18,24 stacks=26,198,188,0,0 total=57 pots=.
+raise 0 27
+on=1 street=0 turn=1 queue=1,2 call=25 min=37 pot=135 max=200 live=11111 bets=27,2,12,18,24 stacks=0,198,188,0,0 total=83 pots=.
+call 1 25
+on=1 street=0 turn=2 queue=2 call=15 min=- pot=- max=- live=11111 bets=27,27,12,18,24 stacks=0,173,188,0,0 total=108 pots=.
+can 0
+error: ValueError
+on=1 street=0 turn=2 queue=2 call=15 min=- pot=- max=- live=11111 bets=27,27,12,18,24 stacks=0,173,188,0,0 total=108 pots=.
+call 2 15; collect 27,27,27,18,24 123; burn 4h; board 4s5c5d
+on=1 street=1 turn=1 queue=1,2 call=0 min=2 pot=123 max=173 live=11111 bets=0,0,0,0,0 stacks=0,173,173,0,0 total=123 pots=0+90@0,1,2,3,4|0+24@0,1,2,4|0+9@0,1,2
+setup antes=0,0,0,0,0 blinds=1,2,0,0,0 stacks=27,200,200,18,24 players=5 streets=0,1,2,3 boards=0 types=0
+seat 0 payoff=-27 hole=2c3d up=00 seen=???? down=2c3d open=. stack=0 ante=0 blind=1
+seat 1 payoff=-27 hole=2d3h up=00 seen=???? down=2d3h open=. stack=173 ante=0 blind=2
+seat 2 payoff=-27 hole=2h3s up=00 seen=???? down=2h3s open=. stack=173 ante=0 blind=0
+seat 3 payoff=-18 hole=2s4c up=00 seen=???? down=2s4c open=. stack=0 ante=0 blind=0
+seat 4 payoff=-24 hole=3c4d up=00 seen=???? down=3c4d open=. stack=0 ante=0 blind=0
+board 4s/5c/5d
+board 0 4s5c5d
+deck 5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+burnt=4h mucked=. discarded=./././. reserved=4h
+inplay=4s5c5d2c3d2d3h2h3s2s4c3c4d away=5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs4h
+posting antes=00000 next=. blinds=00000 next=. collect=0
+dealing burn=0 hole=././././. next=- board=0 next=-
+betting opener=0 actor=1 raise=0 count=0 acted=. shorts=.
+showdown allin=0 folded=0 selectors=. runouts=- selected=0 return=-/0 queue=. next=-
+payout kill=00000 next=. pull=00000 next=. pushed=0 amounts=90,24,9
+setup antes=0,0,0,0,0 blinds=1,2,0,0,0 stacks=27,200,200,18,24 players=5 streets=0,1,2,3 boards=0 types=0
+seat 0 payoff=-27 hole=2c3d up=00 seen=???? down=2c3d open=. stack=0 ante=0 blind=1
+seat 1 payoff=-27 hole=2d3h up=00 seen=???? down=2d3h open=. stack=173 ante=0 blind=2
+seat 2 payoff=-27 hole=2h3s up=00 seen=???? down=2h3s open=. stack=173 ante=0 blind=0
+seat 3 payoff=-18 hole=2s4c up=00 seen=???? down=2s4c open=. stack=0 ante=0 blind=0
+seat 4 payoff=-24 hole=3c4d up=00 seen=???? down=3c4d open=. stack=0 ante=0 blind=0
+board 4s/5c/5d
+board 0 4s5c5d
+deck 5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+burnt=4h mucked=. discarded=./././. reserved=4h
+inplay=4s5c5d2c3d2d3h2h3s2s4c3c4d away=5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs4h
+posting antes=00000 next=. blinds=00000 next=. collect=0
+dealing burn=0 hole=././././. next=- board=0 next=-
+betting opener=0 actor=1 raise=0 count=0 acted=. shorts=.
+showdown allin=0 folded=0 selectors=. runouts=- selected=0 return=-/0 queue=. next=-
+payout kill=00000 next=. pull=00000 next=. pushed=0 amounts=90,24,9

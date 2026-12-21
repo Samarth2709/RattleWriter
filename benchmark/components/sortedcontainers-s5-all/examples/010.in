@@ -1,0 +1,5 @@
+s_new 0 mod5 [1,6,11,2,7,3]
+s_reset 0 4
+s_dump 0
+s_bkl 0 1
+s_irk 0 1 2 1 1 1

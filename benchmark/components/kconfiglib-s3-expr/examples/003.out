@@ -1,0 +1,34 @@
+tokens DEFAULT const:"m" IF const:"m" end
+default const:"m"
+  str "m"
+  named "<m>"
+  value 1
+  items const:"m"
+  needs const:"m"
+  and const:"m"
+  or const:"m"
+cond (AND const:"m" sym:"MODULES")
+  str "m && MODULES"
+  named "<m> && <MODULES>"
+  value 0
+  items sym:"MODULES" const:"m"
+  needs sym:"MODULES" const:"m"
+  and const:"m" ; sym:"MODULES"
+  or (AND const:"m" sym:"MODULES")
+tokens DEFAULT sym:"A" EQUAL const:"m" end
+default (EQUAL sym:"A" const:"m")
+  str "A = m"
+  named "<A> = <m>"
+  value 0
+  items sym:"A" const:"m"
+  needs sym:"A"
+  and (EQUAL sym:"A" const:"m")
+  or (EQUAL sym:"A" const:"m")
+cond const:"y"
+  str "y"
+  named "<y>"
+  value 2
+  items const:"y"
+  needs const:"y"
+  and const:"y"
+  or const:"y"

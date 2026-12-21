@@ -1,0 +1,10 @@
+sym N tristate n
+sym M tristate m
+sym Y tristate y
+sym F bool n
+sym T bool y
+eval & M Y
+eval | M N
+eval ! M
+eval & N Y
+eval | Y N

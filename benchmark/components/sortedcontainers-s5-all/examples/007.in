@@ -1,0 +1,5 @@
+d_new 0 none pairs [1:10,2:20]
+d_or 2 0 dict [2:99,3:30]
+d_ror 1 proxy [1:5,4:40] 0
+d_dump 1
+d_dump 2

@@ -1,0 +1,41 @@
+1:15 Doctype "html" - - correct=1
+1:39 StartTag "p" "class"="a" "id"="b&c"
+1:41 Characters "Hi"
+1:46 StartTag "br" /
+1:50 EndTag "p"
+1:50 end errors=0
+1:2 Characters "a "
+1:6 Characters "<"
+1:7 SpaceCharacters " "
+1:9 Characters "b "
+1:14 Characters "&"
+1:19 Characters "&"
+1:20 SpaceCharacters " "
+1:22 Characters "c "
+1:28 Characters "\u{a9}"
+1:29 SpaceCharacters " "
+1:35 Characters "A"
+1:39 ParseError numeric-entity-without-semicolon
+1:39 Characters "B"
+1:39 end errors=0
+1:18 Comment " a comment "
+1:26 ParseError unexpected-char-in-comment
+1:29 ParseError unexpected-bang-after-double-dash-in-comment
+1:30 Comment " -- "
+1:30 end errors=0
+1:2 Characters "a "
+1:7 Characters "&"
+1:8 SpaceCharacters " "
+1:9 Characters "<"
+1:20 Characters "b>not a tag"
+1:23 Characters "</b"
+1:24 Characters ">"
+1:33 EndTag "title"
+1:38 Characters "after"
+1:38 end errors=0
+1:8 Characters "a &amp; "
+1:9 Characters "<"
+1:11 Characters "b>"
+1:19 EndTag "style"
+1:24 Characters "after"
+1:24 end errors=0

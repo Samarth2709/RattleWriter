@@ -1,0 +1,23 @@
+{
+ "id": "patricia-s4-full",
+ "repo": "sile/patricia_tree",
+ "commit": "f959e447722792af0bd891a16376e1cd591f4bb9",
+ "upstream_dir": "patricia_tree",
+ "license": "MIT",
+ "language": "rust",
+ "type": "stateful-engine",
+ "size": "S4",
+ "summary": "The whole patricia_tree crate: memory-compact radix-tree maps and sets with byte or string keys, prefix queries, splitting and every iterator.",
+ "domain": "First line `bytes` or `str`, then one operation per line on eight maps and eight sets; keys in hex (valid UTF-8 for `str`), values signed 64-bit integers; at most 2,000,000 bytes, with limits on tree depth and total work. domain.py is the exact definition.",
+ "scope": [{"path": "src/lib.rs", "lines": [[49, 194]]},
+           {"path": "src/node.rs", "lines": [[17, 195], [227, 233], [243, 1069]]},
+           {"path": "src/tree.rs", "lines": [[1, 20], [29, 228]]},
+           {"path": "src/map.rs", "lines": [[1, 106], [127, 759]]},
+           {"path": "src/set.rs", "lines": [[1, 91], [110, 343]]}],
+ "provenance": [{"path": "src/lib.rs", "upstream": "src/lib.rs"}, {"path": "src/node.rs", "upstream": "src/node.rs"},
+                {"path": "src/tree.rs", "upstream": "src/tree.rs"}, {"path": "src/map.rs", "upstream": "src/map.rs"},
+                {"path": "src/set.rs", "upstream": "src/set.rs"}],
+ "build": [["cargo", "build", "{cargo_flags}", "--offline", "--quiet"]],
+ "run": ["target/{profile}/runner"],
+ "timeout_s": 5
+}

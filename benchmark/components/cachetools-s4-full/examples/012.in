@@ -1,0 +1,7 @@
+new dict
+wrap f0 default both info
+do raise ValueError
+call f0 1
+call f0 1
+info f0
+attrs f0

@@ -1,0 +1,9 @@
+d_new 0 mod5 pairs [-6:20,-4:4,4:25,-8:-32,10:-47,6:33,0:21,5:12]
+d_reset 0 4
+s_new 0 neg [8,-10,-10,4,10,2,7,-6,-1,7]
+s_reset 0 4
+d_set 0 3 19
+d_dump 0
+s_add 0 6
+s_discard 0 -10
+s_dump 0

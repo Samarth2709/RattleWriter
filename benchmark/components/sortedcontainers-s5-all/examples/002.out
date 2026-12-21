@@ -1,0 +1,4 @@
+ok
+type=SKL key=key:neg len=4 load=1000 offset=0 index=[] maxes=[-1] keys=[-4,-3,-2,-1] lists=[4,3,2,1]
+2
+[3,2,1]

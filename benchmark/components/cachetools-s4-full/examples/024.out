@@ -1,0 +1,10 @@
+ok
+trace=+Lf0 -Lf0 f0(1) +Lf0 -Lf0 +Lf0 notify -Lf0
+1/1/10
+trace=+Lf0 -Lf0 f0(2) +Lf0 -Lf0 +Lf0 notify -Lf0
+2/2/10
+trace=+Lf0 -Lf0 f0(3) +Lf0 -Lf0 +Lf0 notify -Lf0
+3/3/10
+ok
+size=2 max=2 len=2 items=(2):2/2/10,(3):3/3/10
+size=2 len=2 calls=0/1/0

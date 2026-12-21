@@ -1,0 +1,5 @@
+ok
+ok
+key=key:mod5 set=[1,2,3,6,7,11] list={type=SKL key=key:mod5 len=6 load=4 offset=0 index=[] maxes=[2,3] keys=[1,1,1,2|2,3] lists=[1,6,11,2|7,3]}
+0
+[7,2,11,6,1]

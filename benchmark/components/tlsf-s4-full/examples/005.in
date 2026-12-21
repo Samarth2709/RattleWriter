@@ -1,0 +1,8 @@
+dyn
+alloc 0 128
+realloc 0 4096
+aalloc 1 256 100
+check
+free 1
+free 0
+dump

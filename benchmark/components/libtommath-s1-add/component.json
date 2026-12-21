@@ -1,0 +1,73 @@
+{
+ "id": "libtommath-s1-add",
+ "repo": "libtom/libtommath",
+ "commit": "76f6321cda7a22f344aaa9d58977965f75f2de5f",
+ "upstream_dir": "libtommath",
+ "license": "Unlicense",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S1",
+ "summary": "Adds the magnitudes of two arbitrary-precision integers digit by digit with carry, into a third that may be one of them.",
+ "domain": "Scripts of up to 20,000 lines and 2,000,000 bytes over 16 registers with the operations set, show, dump, fail and add; numbers below 4,000 28-bit digits, and a bound on the total work. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/s_mp_add.c",
+   "lines": [
+    [
+     8,
+     69
+    ]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/tommath.h",
+   "upstream": "tommath.h"
+  },
+  {
+   "path": "src/tommath_private.h",
+   "upstream": "tommath_private.h"
+  },
+  {
+   "path": "src/mp_clamp.c",
+   "upstream": "mp_clamp.c"
+  },
+  {
+   "path": "src/mp_grow.c",
+   "upstream": "mp_grow.c"
+  },
+  {
+   "path": "src/s_mp_add.c",
+   "upstream": "s_mp_add.c"
+  },
+  {
+   "path": "src/s_mp_zero_digs.c",
+   "upstream": "s_mp_zero_digs.c"
+  },
+  {
+   "path": "src/tommath_class.h",
+   "upstream": null,
+   "reason": "feature selection: lists the functions this component compiles, in place of upstream's generated dependency header"
+  }
+ ],
+ "build": [
+  [
+   "{cc}",
+   "{cflags}",
+   "-std=gnu11",
+   "-DMP_32BIT",
+   "-DMP_MALLOC=rw_malloc",
+   "-DMP_REALLOC=rw_realloc",
+   "-DMP_CALLOC=rw_calloc",
+   "-DMP_FREE=rw_free",
+   "-o",
+   "runner",
+   "runner.c"
+  ]
+ ],
+ "run": [
+  "./runner"
+ ],
+ "timeout_s": 5
+}

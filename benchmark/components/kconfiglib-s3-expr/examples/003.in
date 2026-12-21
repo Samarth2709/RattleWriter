@@ -1,0 +1,2 @@
+line default m if m
+line default A = m

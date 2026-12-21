@@ -1,0 +1,10 @@
+bytes
+insert 0 6162 1
+insert 0 6163 2
+insert 0 61 3
+remove 0 6162
+dump 0
+remove 0 61
+dump 0
+remove 0 61
+len 0

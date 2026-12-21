@@ -1,0 +1,10 @@
+1:2 Characters "a "
+1:7 Characters "&"
+1:8 SpaceCharacters " "
+1:9 Characters "<"
+1:20 Characters "b>not a tag"
+1:23 Characters "</b"
+1:24 Characters ">"
+1:33 EndTag "title"
+1:38 Characters "after"
+1:38 end errors=0

@@ -1,0 +1,16 @@
+tokens end
+tokens DEPENDS ON sym:"CONFIG_X" EQUAL const:"CONFIG" end
+dep (EQUAL sym:"CONFIG_X" const:"CONFIG")
+  str "CONFIG_X = "CONFIG""
+  named "<CONFIG_X> = <CONFIG>"
+  value 0
+  items const:"CONFIG" sym:"CONFIG_X"
+  needs 
+  and (EQUAL sym:"CONFIG_X" const:"CONFIG")
+  or (EQUAL sym:"CONFIG_X" const:"CONFIG")
+syms "MODULES" "CONFIG_X"
+consts "n" "m" "y" "CONFIG"
+"<variable pre, recursive, value 'CONFIG'>" 0
+env 
+both (EQUAL sym:"CONFIG_X" const:"CONFIG")
+either (EQUAL sym:"CONFIG_X" const:"CONFIG")

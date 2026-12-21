@@ -1,0 +1,42 @@
+{
+ "id": "kconfiglib-s3-expr",
+ "repo": "zephyrproject-rtos/Kconfiglib",
+ "commit": "b8535af53f0650a69e52db4bf8585c09d55852e7",
+ "upstream_dir": "kconfiglib",
+ "license": "ISC",
+ "language": "python",
+ "type": "rule-engine",
+ "size": "S3",
+ "summary": "The expression front end of Kconfig: line tokenizer, macro preprocessor, recursive-descent expression parser, and the functions that print, evaluate, split and search expressions.",
+ "domain": "A script of at most 200,000 bytes of UTF-8 text, one command per line (README.md has the format). Kconfig lines are arbitrary text of tab, printable ASCII and four fixed non-ASCII characters, with at most 500 `$` and 1,000 operator characters each. Errors are in the domain. Numbers of magnitude 2^62 or more count as text, and the runner stops a script whose macros grow too much. domain.py is the exact definition.",
+ "scope": [
+  {
+   "path": "src/kconfexpr.py",
+   "lines": [
+    [12, 730],
+    [798, 1026],
+    [1032, 1057],
+    [1159, 1205],
+    [1259, 1274],
+    [1279, 1291],
+    [1305, 1338]
+   ]
+  }
+ ],
+ "provenance": [
+  {
+   "path": "src/kconfexpr.py",
+   "upstream": "kconfiglib.py",
+   "excerpt": true,
+   "glue_lines": [
+    [1, 6]
+   ]
+  }
+ ],
+ "timeout_s": 5,
+ "build": [],
+ "run": [
+  "{python}",
+  "runner.py"
+ ]
+}

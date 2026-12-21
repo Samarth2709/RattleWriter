@@ -1,0 +1,4 @@
+env ARCH x86
+line source "arch/$(ARCH)/Kconfig"
+line source "arch/$ARCH/Kconfig"
+line menu Unquoted

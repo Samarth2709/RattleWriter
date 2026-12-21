@@ -1,0 +1,8 @@
+init 4080
+aalloc 0 null
+aalloc 0 null
+aalloc 0 48 24 1
+usable 0 24
+check ok
+edge_nulls 0 0 0 0 0 0 -1 -1 0 -1
+edge_stats 7 7 7 7 7 7 / 0 0 0 0 0 0

@@ -1,0 +1,6 @@
+d_get 0 1
+d_popitem 0
+d_peekitem 0
+s_remove 0 1
+s_pop 0
+l_notimpl 0 append

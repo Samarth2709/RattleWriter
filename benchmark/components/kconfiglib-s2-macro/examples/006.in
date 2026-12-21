@@ -1,0 +1,4 @@
+at sub/Kconfig 10
+let here := $(filename):$(lineno)
+value here
+let $(info,at $(here))

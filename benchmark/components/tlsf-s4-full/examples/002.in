@@ -1,0 +1,7 @@
+init 0 65536
+aalloc 0 64 100
+aalloc 1 4096 200
+usable 0
+usable 1
+check
+dump

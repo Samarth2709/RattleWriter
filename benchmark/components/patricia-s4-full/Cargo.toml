@@ -1,0 +1,19 @@
+[package]
+name = "runner"
+version = "0.1.0"
+edition = "2024"
+publish = false
+autolib = false
+
+[[bin]]
+name = "runner"
+path = "runner.rs"
+
+[dependencies]
+patricia_tree = { path = "keys" }
+
+# Upstream shows a tree's root node only to its serialization code and its tests. The runner includes the modules with this
+# feature on, to print the nodes. Upstream's serialization.rs is not used, and neither is the serde crate.
+[features]
+default = ["serde"]
+serde = []

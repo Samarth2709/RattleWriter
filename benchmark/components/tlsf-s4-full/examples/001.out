@@ -1,0 +1,17 @@
+init 65520
+alloc 0 8 512
+alloc 1 528 256
+free 0 ok
+realloc 1 528 704 1
+check ok
+stats 0 64800 63488 704 3 2 32
+verify 1 0 1247603011413804389
+dump fixed=1 size=65536 arena=0 fl=260
+blk 8 512 1 0 -1
+blk 528 704 0 1 8
+blk 1240 64288 1 0 -1
+sent 65536 0 0 1 1240
+sl 2 1
+sl 8 1073741824
+bin 2 0 8:512:1
+bin 8 30 1240:64288:1

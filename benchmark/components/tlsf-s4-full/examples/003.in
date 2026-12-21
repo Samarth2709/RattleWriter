@@ -1,0 +1,7 @@
+init 0 8192
+alloc 0 512
+free 0
+calloc 0 17 3
+check
+verify
+stats

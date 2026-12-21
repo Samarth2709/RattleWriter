@@ -1,0 +1,6 @@
+sym A int 10
+sym B unknown 0xa
+sym C unknown 9
+eval = A B
+eval < A C
+eval > A C

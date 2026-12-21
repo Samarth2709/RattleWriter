@@ -1,0 +1,3 @@
+line depends on A if B
+line depends on y if A
+dump

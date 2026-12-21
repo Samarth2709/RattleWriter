@@ -1,0 +1,5 @@
+sym A int 10
+sym B hex a
+line if A = B
+line if A > 9
+line if A < foo

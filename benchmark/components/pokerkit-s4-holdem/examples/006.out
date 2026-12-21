@@ -1,0 +1,21 @@
+# hand
+blind 0 2; blind 1 1; hole 0 2c 0; hole 1 2d 0; hole 0 2h 0; hole 1 2s 0
+on=1 street=0 turn=1 queue=1,0 call=1 min=4 pot=5 max=5 live=11 bets=2,1 stacks=3,4 total=3 pots=.
+raise 1 5
+on=1 street=0 turn=0 queue=0 call=3 min=- pot=- max=- live=11 bets=2,5 stacks=3,0 total=7 pots=.
+call 0 3; collect 5,5 10; show 1 2d2s; show 0 2c2h; burn 3c; board 3d3h3s; board 4c4d4h; burn 4s; board 5c; board 5d; burn 5h; board 5s; board 6c; push 3,2 5 0 0 0; push 3,2 5 0 1 0; pull 0 6; pull 1 4
+on=0 street=- turn=- queue=. call=- min=- pot=- max=- live=11 bets=0,0 stacks=6,4 total=0 pots=0+0@0,1
+setup antes=0,0 blinds=1,2 stacks=5,5 players=2 streets=0,1,2,3 boards=0,1 types=0
+seat 0 payoff=1 hole=2c2h up=11 seen=2c2h down=. open=2c2h stack=0 ante=0 blind=2
+seat 1 payoff=-1 hole=2d2s up=11 seen=2d2s down=. open=2d2s stack=0 ante=0 blind=1
+board 3d4c/3h4d/3s4h/5c5d/5s6c
+board 0 3d3h3s5c5s
+board 1 4c4d4h5d6c
+deck 6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+burnt=3c4s5h mucked=. discarded=./././. reserved=3c4s5h
+inplay=3d4c3h4d3s4h5c5d5s6c2c2h2d2s away=6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs3c4s5h
+posting antes=00 next=. blinds=00 next=. collect=0
+dealing burn=0 hole=./. next=- board=0,0 next=-
+betting opener=0 actor=- raise=0 count=0 acted=. shorts=.
+showdown allin=1 folded=0 selectors=. runouts=- selected=1 return=-/0 queue=. next=-
+payout kill=00 next=. pull=00 next=. pushed=10 amounts=0

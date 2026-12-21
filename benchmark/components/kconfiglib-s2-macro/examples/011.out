@@ -1,0 +1,3 @@
+"[args][args|][args|a|b]"
+"onexx 2:1;2 a + b,c Kconfig:0"
+error: KconfigError Kconfig:0

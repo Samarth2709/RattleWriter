@@ -1,0 +1,21 @@
+tokens RANGE sym:"1" sym:"0x10" IF sym:"A" end
+range sym:"1" sym:"0x10"
+cond sym:"A"
+  str "A"
+  named "<A>"
+  value 0
+  items sym:"A"
+  needs sym:"A"
+  and sym:"A"
+  or sym:"A"
+tokens SELECT sym:"B" IF sym:"C" end
+target sym:"B"
+cond sym:"C"
+  str "C"
+  named "<C>"
+  value 0
+  items sym:"C"
+  needs sym:"C"
+  and sym:"C"
+  or sym:"C"
+error: KconfigError Kconfig:3

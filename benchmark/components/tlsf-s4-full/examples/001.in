@@ -1,0 +1,9 @@
+init 0 65536
+alloc 0 512
+alloc 1 256
+free 0
+realloc 1 700
+check
+stats
+verify
+dump

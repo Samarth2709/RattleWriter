@@ -1,0 +1,6 @@
+1:15 Doctype "html" - - correct=1
+1:39 StartTag "p" "class"="a" "id"="b&c"
+1:41 Characters "Hi"
+1:46 StartTag "br" /
+1:50 EndTag "p"
+1:50 end errors=0

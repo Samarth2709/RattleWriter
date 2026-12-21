@@ -1,0 +1,5 @@
+data {"x":{"p":1,"q":null,"r":3}}
+"x.*"
+"keys(x)"
+"values(x)"
+"length(x)"

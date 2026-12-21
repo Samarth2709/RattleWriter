@@ -1,0 +1,26 @@
+{
+ "id": "jimtcl-s2-glob",
+ "repo": "msteveb/jimtcl",
+ "commit": "6c4d3293f477eb2b8b7d147fc092dca7db0832fd",
+ "upstream_dir": "jimtcl",
+ "license": "BSD-2-Clause",
+ "language": "c",
+ "type": "rule-engine",
+ "size": "S2",
+ "summary": "UTF-8 glob-style pattern matching, character-set matching (glob and scan modes), and Unicode case folding from Jim Tcl.",
+ "domain": "Zero or more newline-terminated commands: 'g <0|1> <pat-hex> <str-hex>' for JimGlobMatch and 'c <0..3> <codepoint> <pat-hex>' for JimCharsetMatch, using '-' for empty byte strings. At most 2,000,000 bytes, code points in 0..0x1fffff, bounded '*' backtracking work, and when str is empty in 'g', pat has no NUL byte and does not start with '?' if longer than 1 byte. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/glob.c", "lines": [[8, 191]]},
+  {"path": "src/utf8.c", "lines": [[110, 148], [166, 191]]}
+ ],
+ "provenance": [
+  {"path": "src/glob.c", "upstream": "jim.c", "excerpt": true, "glue_lines": [[1, 6]]},
+  {"path": "src/utf8.c", "upstream": "utf8.c"},
+  {"path": "src/utf8.h", "upstream": "utf8.h"},
+  {"path": "src/jim-config.h", "upstream": null, "reason": "Minimal pinned configuration header enabling JIM_UTF8 and USE_UTF8 without running autosetup."},
+  {"path": "src/_unicode_mapping.c", "upstream": null, "reason": "Unicode case-mapping tables generated deterministically from upstream UnicodeData.txt using upstream parse-unidata.tcl."}
+ ],
+ "build": [["{cc}", "{cflags}", "-std=gnu99", "-Isrc", "-o", "runner", "runner.c", "src/utf8.c"]],
+ "run": ["./runner"],
+ "timeout_s": 5
+}

@@ -1,0 +1,29 @@
+ok
+ok
+tokens IF sym:"A" EQUAL sym:"B" end
+if (EQUAL sym:"A" sym:"B")
+  str "A = B"
+  named "<A> = <B>"
+  value 2
+  items sym:"A" sym:"B"
+  needs 
+  and (EQUAL sym:"A" sym:"B")
+  or (EQUAL sym:"A" sym:"B")
+tokens IF sym:"A" GREATER sym:"9" end
+if (GREATER sym:"A" sym:"9")
+  str "A > 9"
+  named "<A> > <9>"
+  value 2
+  items sym:"9" sym:"A"
+  needs 
+  and (GREATER sym:"A" sym:"9")
+  or (GREATER sym:"A" sym:"9")
+tokens IF sym:"A" LESS sym:"foo" end
+if (LESS sym:"A" sym:"foo")
+  str "A < foo"
+  named "<A> < <foo>"
+  value 2
+  items sym:"A" sym:"foo"
+  needs 
+  and (LESS sym:"A" sym:"foo")
+  or (LESS sym:"A" sym:"foo")

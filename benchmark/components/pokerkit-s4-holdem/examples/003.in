@@ -1,0 +1,22 @@
+new players=2 antes=1 blinds=2,4 min=4 stacks=100,30 mode=C auto=ACBKPL
+hole AsKs
+hole QdQh
+raise 100
+call
+runout 2
+runout 2
+show
+show
+burn
+board
+burn
+board
+burn
+board
+burn
+board
+burn
+board
+burn
+board
+dump

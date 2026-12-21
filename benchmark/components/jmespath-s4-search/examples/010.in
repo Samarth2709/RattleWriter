@@ -1,0 +1,5 @@
+data {"a":{"x":1},"b":{"y":2}}
+"merge(a, b)"
+"merge(a, {x: `5`})"
+"{both: [a, b], n: a.x}"
+show

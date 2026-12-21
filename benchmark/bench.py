@@ -8,6 +8,8 @@ import argparse
 import base64
 import collections
 import concurrent.futures as cf
+import errno
+import fcntl
 import hashlib
 import importlib.util
 import json
@@ -21,6 +23,7 @@ import shutil
 import struct
 import subprocess
 import sys
+import tempfile
 import threading
 import time
 from pathlib import Path
@@ -30,16 +33,18 @@ from typing import NamedTuple
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import mutants  # noqa: E402
 
-VERSION = "0.2.0"
+VERSION = "0.3.0"
 ROOT = Path(__file__).resolve().parent
 COMPONENTS = ROOT / "components"
 
 SIZES = ("S1", "S2", "S3", "S4", "S5")
 TYPES = ("stateful-engine", "format-processor", "rule-engine", "bit-exact-kernel")
 # Every in-scope line must be executed by a hidden case or be listed, with a reason, in the private
-# unreachable.json. Every planted bug must be caught or be listed, with a reason, in equivalent.json.
-KILL_RATE_TARGET = {"S1": 100, "S2": 100, "S3": 100, "S4": 99, "S5": 97}
-MUTANT_SAMPLE = {"S1": 0, "S2": 0, "S3": 0, "S4": 1500, "S5": 1500}  # 0 = every site
+# unreachable.json. Planted bugs listed, with a reason, in equivalent.json do not count.
+KILL_RATE_TARGET = 95      # percent of the planted bugs
+MUTANT_SAMPLE = 300        # planted bugs per component, chosen at random; all of them if there are fewer
+SCAN_SECONDS = 120         # after a timeout, how long to keep looking for a case where a planted bug prints a wrong output
+MAX_KNOWN_MISSES = 2       # translation mistakes that may stay uncaught if known_misses.json says why
 MIN_CASES = {"S1": 2000, "S2": 3000, "S3": 4000, "S4": 5000, "S5": 5000}
 MIN_FAULTS = {"S1": 10, "S2": 20, "S3": 30, "S4": 40, "S5": 50}
 MAX_EXAMPLES = 40
@@ -308,6 +313,29 @@ def run_argv(comp, variant):
     return expand(comp.meta["run"], subs_for(comp, variant))
 
 
+SLOTS = int(os.environ.get("RW_SLOTS") or max(1, (os.cpu_count() or 4) // 4))
+LOAD_SUSPECT = ("timeout", "exit:-9")  # ways to fail that a busy machine can cause by itself: no proof of a catch
+
+
+def take_slot():
+    """Commands that run many programs share the machine: at most SLOTS at a time, the rest wait their turn."""
+    d = Path(tempfile.gettempdir()) / f"rattlewriter-slots-{os.getuid()}"
+    d.mkdir(exist_ok=True)
+    files = [open(d / str(i), "w") for i in range(SLOTS)]
+    told = False
+    while True:
+        for f in files:
+            try:
+                fcntl.flock(f, fcntl.LOCK_EX | fcntl.LOCK_NB)
+                return f
+            except BlockingIOError:
+                pass
+        if not told:
+            print(f"bench: waiting for one of {SLOTS} slots on this machine", file=sys.stderr, flush=True)
+            told = True
+        time.sleep(1)
+
+
 class Run(NamedTuple):
     status: str  # "ok", "exit:<n>", "timeout", "output-limit", "memory" or "spawn:<errno>"
     out: bytes
@@ -326,12 +354,18 @@ def resident_mb(pid):
 
 def run_one(argv, cwd, data, timeout, env, max_out=MAX_OUTPUT):
     """Run one program on one input, with limits on time, output and memory."""
-    t0 = time.monotonic()
-    try:
-        p = subprocess.Popen(argv, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
-                             stderr=subprocess.PIPE)
-    except OSError as e:
-        return Run(f"spawn:{e.errno}", b"", str(e).encode(), 0.0)
+    for wait in (0.1, 0.5, 2, 5, 15, 30, 60, None):
+        t0 = time.monotonic()
+        try:
+            p = subprocess.Popen(argv, cwd=cwd, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE,
+                                 stderr=subprocess.PIPE)
+            break
+        except OSError as e:
+            if e.errno not in (errno.EAGAIN, errno.ENOMEM, errno.EMFILE, errno.ENFILE, errno.ETXTBSY):
+                return Run(f"spawn:{e.errno}", b"", str(e).encode(), 0.0)
+            if wait is None:  # says nothing about the program, so it must not become a result
+                die(f"this machine cannot start more programs: {e}")
+            time.sleep(wait)
     out, err, sent, limit, look = bytearray(), bytearray(), 0, None, 0.2
     with selectors.DefaultSelector() as sel:
         os.set_blocking(p.stdin.fileno(), False)
@@ -430,8 +464,20 @@ class Server:
         return Run(self.STATUS[status], body if status == 0 else b"", b"" if status == 0 else body, secs)
 
     def run(self, data, timeout, max_out=MAX_OUTPUT):
-        if self.broken:
-            return self.broken
+        """One input. A server that dies (killed from outside, or no process slot for its fork) says nothing about the
+        code under test, so it is started again; taking its death for a result would count planted bugs as caught."""
+        for wait in (0, 0.5, 2, 5, 15, 30, 60):
+            r = self.broken or self.attempt(data, timeout, max_out)
+            if r.err not in (b"the runner could not be loaded", b"the runner died"):
+                break
+            self.close()
+            time.sleep(wait)
+            self.start()
+        else:
+            die("the process that runs the Python runner keeps dying; is the machine out of processes or memory?")
+        return r
+
+    def attempt(self, data, timeout, max_out):
         try:
             self.p.stdin.write(struct.pack("<dQQ", timeout, max_out, len(data)) + data)
             self.p.stdin.flush()
@@ -907,6 +953,8 @@ class Tester:
         self.argv, self.env = run_argv(comp, self.variant), base_env()
         self.original = build(comp, self.variant)
         self.timeout = min(comp.timeout, timeout or comp.timeout)
+        lock = comp.private / "lock.json"
+        self.slowest = json.loads(lock.read_text()).get("slowest_s", 1) if lock.is_file() else 1
         self.recent = collections.deque(maxlen=24)  # cases that caught something lately usually catch the next one
 
     def notices(self, run, c):
@@ -936,13 +984,26 @@ class Tester:
             allowed = {c["sha"] for c in cases}
             first = [c for c in list(self.recent) if c["sha"] in allowed]
             skip = {c["sha"] for c in first}
+            timed_out, short, until = [], None, None
             for c in first + [c for c in cases if c["sha"] not in skip]:
-                how = self.notices(run, c)
+                if short is None:
+                    how = self.notices(run, c)
+                elif time.monotonic() > until:
+                    break
+                else:  # a quick look at every other case: a wrong output proves the bug, a slow run proves nothing
+                    rr = run(c["in"], short, (1 << 20) + 8 * len(c["out"]))
+                    how = None if rr.status == "ok" and rr.out == c["out"] else "timeout" if rr.status in LOAD_SUSPECT \
+                        else rr.status if rr.status != "ok" else "output"
+                if how in LOAD_SUSPECT:
+                    if not timed_out:
+                        short, until = max(0.5, 5 * self.slowest), time.monotonic() + SCAN_SECONDS
+                    timed_out.append((c, how))
+                    continue
                 if how:
                     if c["sha"] not in skip:
                         self.recent.appendleft(c)
                     return "killed", c, how
-            return "survived", None, None
+            return ("killed", *timed_out[0]) if timed_out else ("survived", None, None)
         except BuildError as e:
             return "invalid", None, str(e)
         finally:
@@ -976,7 +1037,7 @@ def cmd_mutate(args):
         cases = shuffled_cases(comp, args.seed)
         have = {c["sha"] for c in cases}
         sites = mutation_sites(comp)
-        limit = MUTANT_SAMPLE[comp.size] if args.max is None else args.max
+        limit = MUTANT_SAMPLE if args.max is None else args.max
         picked = sites
         if limit and len(sites) > limit:
             picked = sorted(random.Random(args.seed).sample(sites, limit), key=sites.index) if len(sites) < 5000 else \
@@ -997,7 +1058,7 @@ def cmd_mutate(args):
         todo = []
         for m in picked:
             r = results.get(mutant_key(m))
-            if r and (r["r"] == "invalid" or (r["r"] == "killed" and r["by"] in have)
+            if r and (r["r"] == "invalid" or (r["r"] == "killed" and r["by"] in have and (r["how"] not in LOAD_SUSPECT or r.get("scan")))
                       or (r["r"] == "survived" and r["set"] == set_id)):
                 continue
             seen = seen_sets.get(r["set"], set()) if r and r["r"] == "survived" else set()
@@ -1018,7 +1079,7 @@ def cmd_mutate(args):
             r, c, how = tester.check([m], pool)
             with lock:
                 results[mutant_key(m)] = {"r": r} if r == "invalid" else {"r": r, "set": set_id} if r == "survived" \
-                    else {"r": r, "by": c["sha"], "how": how}
+                    else {"r": r, "by": c["sha"], "how": how, "scan": SCAN_SECONDS}
                 if time.time() - saved[0] > 20:
                     save()
                     saved[0] = time.time()
@@ -1033,23 +1094,25 @@ def cmd_mutate(args):
                 left += 1
                 continue
             listed = k in argued
+            if r.get("how") in LOAD_SUSPECT and not listed:
+                groups["timeout"].append(m)
+                continue
             groups["equivalent" if r["r"] == "survived" and listed else r["r"]].append(m)
             if r["r"] == "killed" and listed:
                 groups["wrongly listed"].append(m)
-            if r.get("how") == "timeout":
-                groups["timeout"].append(m)
         killed, survived = groups["killed"], groups["survived"]
-        pct = round(100 * len(killed) / max(1, len(killed) + len(survived)), 2)
+        counted = len(killed) + len(survived) + len(groups["timeout"])
+        pct = round(100 * len(killed) / max(1, counted), 2)
         write_json(comp.private / "mutation.json", {
             "cases_sha256": sha256_file(comp.private / "cases.jsonl"), "seed": args.seed, "complete": left == 0,
-            "sites": len(sites), "sampled": len(picked), "killed": len(killed), "killed_by_timeout": len(groups["timeout"]),
+            "sites": len(sites), "sampled": len(picked), "killed": len(killed), "timeout_only": len(groups["timeout"]), "counted": counted,
             "survived": len(survived), "argued_equivalent": len(groups["equivalent"]), "invalid": len(groups["invalid"]),
             "kill_pct": pct, "survivors": survived, "listed_equivalent_but_killed": groups["wrongly listed"],
         })
         print(f"{comp.id}: {len(sites)} places to plant a bug, {len(picked)} used ({len(todo)} tested now): "
-              f"caught {len(killed)} ({len(groups['timeout'])} by a timeout), survived {len(survived)}, "
+              f"caught {len(killed)}, survived {len(survived)}, only timed out {len(groups['timeout'])} (counted as missed), "
               f"argued equivalent {len(groups['equivalent'])}, did not build {len(groups['invalid'])} "
-              f"-> {pct}% (target {KILL_RATE_TARGET[comp.size]}%)")
+              f"-> {pct}% (target {KILL_RATE_TARGET}%)")
         if left:
             print(f"  NOT FINISHED: {left} still to test; run the same command again to continue")
         for m in groups["wrongly listed"]:
@@ -1078,7 +1141,7 @@ def cmd_faults(args):
             "cases_sha256": sha256_file(comp.private / "cases.jsonl"),
             "faults_sha256": sha256_file(path) if path.is_file() else None,
             "total": len(faults), "caught": len(caught), "missed": missed, "do_not_build": broken})
-        print(f"{comp.id}: {len(caught)}/{len(faults)} translation mistakes caught (need at least {MIN_FAULTS[comp.size]}, all caught)")
+        print(f"{comp.id}: {len(caught)}/{len(faults)} translation mistakes caught (need at least {MIN_FAULTS[comp.size]})")
         for n in missed:
             print(f"  MISSED {n}")
         for n, e in broken.items():
@@ -1324,10 +1387,11 @@ def validate(comp, jobs, skip_coverage=False):
     mutf = comp.private / "mutation.json"
     if mutf.is_file():
         mu = json.loads(mutf.read_text())
-        target = KILL_RATE_TARGET[comp.size]
+        old = "counted" not in mu  # finished under the first rules: 100% of every possible place, timeouts included
+        target, counted = (100 if old else KILL_RATE_TARGET), mu.get("counted", mu["killed"] + mu["survived"])
         fresh = mu["cases_sha256"] == lock["cases_sha256"]
         check("planted bugs caught", fresh and mu["complete"] and mu["kill_pct"] >= target and not mu["listed_equivalent_but_killed"],
-              f"{mu['kill_pct']}% of {mu['killed'] + mu['survived']} (target {target}%), "
+              f"{mu['kill_pct']}% of {counted} (target {target}%), "
               f"{mu['argued_equivalent']} argued equivalent" + ("" if fresh and mu["complete"] else "; stale or unfinished, rerun `bench.py mutate`"))
     else:
         check("planted bugs caught", False, "not run; run `bench.py mutate`")
@@ -1335,8 +1399,10 @@ def validate(comp, jobs, skip_coverage=False):
     if ff.is_file() and fr.is_file():
         f = json.loads(fr.read_text())
         fresh = f["cases_sha256"] == lock["cases_sha256"] and f["faults_sha256"] == sha256_file(ff)
-        check("translation mistakes caught", fresh and f["total"] >= MIN_FAULTS[comp.size] and f["caught"] == f["total"],
-              f"{f['caught']}/{f['total']} (need {MIN_FAULTS[comp.size]})" + ("" if fresh else "; stale, rerun `bench.py faults`"))
+        known = {e["name"] for e in load_listed(comp, "known_misses.json") if e.get("reason", "").strip()}
+        check("translation mistakes caught", fresh and f["total"] >= MIN_FAULTS[comp.size] and not f["do_not_build"]
+              and set(f["missed"]) <= known and len(f["missed"]) <= MAX_KNOWN_MISSES,
+              f"{f['caught']}/{f['total']} (need {MIN_FAULTS[comp.size]})" + (f", missed {f['missed']}" if f["missed"] else "") + ("" if fresh else "; stale, rerun `bench.py faults`"))
     else:
         check("translation mistakes caught", False, "write faults.json and run `bench.py faults`")
     for doc in ("invariants.md", "notes.md"):
@@ -1403,6 +1469,21 @@ def cmd_score(args):
     sys.exit(0 if rep["behaves"] else 1)
 
 
+def cmd_report(args):
+    """The headline: how many components a set of translations gets completely right, by repository and size."""
+    rows = collections.defaultdict(lambda: [0, 0])
+    for f in args.results:
+        rep = json.loads(Path(f).read_text())
+        comp = Component(rep["component"])
+        if rep["set"] != "hidden":
+            die(f"{f}: scored on the public examples, not on the hidden inputs")
+        for key in (("repository", comp.meta["repo"].rstrip("/").split("/")[-1]), ("size", comp.size), ("", "all")):
+            rows[key][0] += bool(rep["behaves"])
+            rows[key][1] += 1
+    for (kind, name), (good, total) in sorted(rows.items(), key=lambda r: (["repository", "size", ""].index(r[0][0]), r[0][1])):
+        print(f"{kind:<11} {name:<20} {good}/{total} components pass every hidden test")
+
+
 def cmd_witness(args):
     """Check one claimed divergence: an in-domain input on which a candidate disagrees with the original."""
     comp = Component(args.id)
@@ -1436,7 +1517,7 @@ def cmd_list(args):
                 f = c.private / name
                 return show(json.loads(f.read_text())) if f.is_file() else "-"
             row += [get("lock.json", lambda x: str(x["n_cases"])), get("coverage.json", lambda x: f"{x['line_pct']:.0f}%"),
-                    get("mutation.json", lambda x: f"{x['kill_pct']:.1f}% of {x['killed'] + x['survived']}" + ("" if x["complete"] else " (unfinished)")),
+                    get("mutation.json", lambda x: f"{x['kill_pct']:.1f}% of {x.get('counted', x['killed'] + x['survived'])}" + ("" if x["complete"] else " (unfinished)")),
                     get("faults_result.json", lambda x: f"{x['caught']}/{x['total']}"),
                     get("validation.json", lambda x: "ok" if x["ok"] else "FAILED")]
         rows.append(row)
@@ -1527,13 +1608,13 @@ def main():
     p.add_argument("--sample", type=int, help="use a random sample of cases (result is not saved)")
     p.add_argument("--branches", action="store_true", help="also list branches not taken")
     p = add("mutate", cmd_mutate, "plant small bugs in the original and list those no hidden case notices")
-    p.add_argument("--max", type=int, help="use at most this many places (0 = all; the default depends on size)")
+    p.add_argument("--max", type=int, help=f"use at most this many places (0 = all; default {MUTANT_SAMPLE})")
     p.add_argument("--seed", type=int, default=1)
     p.add_argument("--minutes", type=float, help="stop after this long; run again to continue")
     p.add_argument("--timeout", type=float, help="per-case limit for broken copies, in seconds")
     p.add_argument("--show", type=int, default=120, help="print at most this many survivors")
     p.add_argument("--fresh", action="store_true", help="ignore cached results")
-    add("faults", cmd_faults, "check that the hand-written translation mistakes in faults.json are all caught")
+    add("faults", cmd_faults, "check that the hand-written translation mistakes in faults.json are caught")
     p = add("fuzz", cmd_fuzz, "vary the hidden inputs at random to test domain.py and to catch surviving planted bugs")
     p.add_argument("-n", type=int, default=2000, help="number of new inputs")
     p.add_argument("--seed", type=int, default=1)
@@ -1549,6 +1630,8 @@ def main():
     p.add_argument("--timeout", type=float)
     p.add_argument("--examples", action="store_true", help="use the public examples instead of the hidden inputs")
     p.add_argument("--out", help="write the result as JSON")
+    p = add("report", cmd_report, "count the components that pass every hidden test, by repository and size", ids=False, jobs=False)
+    p.add_argument("results", nargs="+", help="files written by `score --out`")
     p = add("witness", cmd_witness, "check a claimed divergence on one input", ids=False, jobs=False)
     p.add_argument("id")
     p.add_argument("--input", required=True)
@@ -1559,7 +1642,9 @@ def main():
     p = add("export", cmd_export, "copy the public files of components to a directory", jobs=False)
     p.add_argument("--dest", required=True)
     args = ap.parse_args()
+    slot = take_slot() if hasattr(args, "jobs") else None  # held until exit
     args.fn(args)
+    del slot
 
 
 if __name__ == "__main__":

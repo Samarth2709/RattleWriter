@@ -1,0 +1,9 @@
+ok
+ok
+ok
+ok
+ok
+key=key:neg order=[-8,7,0,5,4,-3] items=[7:-26,5:-48,4:-15,0:-35,-3:-43,-8:-43] list={type=SKL key=key:neg len=6 load=4 offset=0 index=[] maxes=[0,8] keys=[-7,-5,-4,0|3,8] lists=[7,5,4,0|-3,-8]}
+ok
+ok
+key=none set=[-10,-8,-7,-6,-4,-2,-1,0,1] list={type=SL len=9 load=4 offset=0 index=[] maxes=[-6,0,1] lists=[-10,-8,-7,-6|-4,-2,-1,0|1]}

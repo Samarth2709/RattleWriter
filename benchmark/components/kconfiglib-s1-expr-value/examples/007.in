@@ -1,0 +1,4 @@
+sym A string 10
+sym B unknown 9
+eval < A B
+eval > A B

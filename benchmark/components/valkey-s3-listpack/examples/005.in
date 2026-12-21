@@ -1,0 +1,6 @@
+lp appendint 1 5
+lp seek -1
+lp delete
+lp seek 0
+lp delete
+lp dump

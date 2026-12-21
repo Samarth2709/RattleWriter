@@ -1,0 +1,6 @@
+data {"l":[{"k":2,"v":"a"},{"k":1,"v":"b"}]}
+"max_by(l, &k).v"
+"min_by(l, &k).v"
+"map(&v, l)"
+"sort_by(l, &v)"
+"sort_by(l, &z)"

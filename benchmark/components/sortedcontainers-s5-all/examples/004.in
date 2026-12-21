@@ -1,0 +1,5 @@
+d_new 0 neg dict [1:10,2:20,3:30]
+d_set 0 4 40
+d_popitem 0
+d_vget 0 items 0
+d_dump 0

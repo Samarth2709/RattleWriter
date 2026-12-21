@@ -1,0 +1,7 @@
+new lru 2 - - unsized raise
+wrap f0 default none info
+call f0 1
+call f0 1
+call f0 2 x=3
+info f0
+state

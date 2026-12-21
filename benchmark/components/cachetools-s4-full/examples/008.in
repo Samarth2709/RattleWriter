@@ -1,0 +1,7 @@
+new lru 2 - - unsized raise
+set 1 10/1/0
+copy 1
+del 1
+state
+use 1
+state

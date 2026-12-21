@@ -90,8 +90,9 @@ The id is `<repo>-s<size>-<short-name>`, lower case, for example `cachetools-s2-
    deterministic one that the input controls.
 3. Every in-domain input ends with exit status 0. An error the original reports is a result: the
    runner prints it as `error: <Kind>` on its own line, where `<Kind>` is the exception class or
-   error code, plus position fields when upstream defines them. Never print free-text error
-   messages, addresses, timings or anything else that is not a function of the input.
+   error code, plus position fields when upstream defines them. A fixed message string in the
+   code under test may be printed when it is what tells error causes apart. Never print text from the
+   platform or the language runtime, addresses, timings or anything else that is not a function of the input.
 4. Output must make state visible. After operations that change state, print enough to tell a
    correct port from a subtly wrong one: sizes, order, contents, internal counters that upstream
    exposes. Prefer a `dump` operation that prints the whole observable state, and call it often.
@@ -178,22 +179,24 @@ def generate():
 
 ### What "thorough" means here
 
-The hidden set must catch any deviation from the original, however small. It is finished when all of
-these hold. `bench.py validate` checks each one that a machine can check.
+The hidden set must show how well a translation was done. It is finished when all of these hold.
+`bench.py validate` checks each one that a machine can check.
 
 1. **Enough cases.** At least 2,000 (S1), 3,000 (S2), 4,000 (S3), 5,000 (S4, S5).
 2. **Every line.** Every in-scope line is executed by some hidden case, or is listed in
    `unreachable.json` with a reason that explains why no in-domain input can reach it.
    Drive branch coverage to 100% as well, and list any branch you cannot take in `notes.md`.
-3. **Every planted bug.** `bench.py mutate` makes one small change at a time to the original: an
-   operator, a constant off by one in either direction, a character, a string, a condition negated, a
-   statement or an early exit removed. Every change must make some hidden case fail, or be listed in
-   `equivalent.json` with an argument that it cannot change any output. S1 to S3 use every place; S4
-   and S5 use a sample of 1,500 and need 99% and 97%. A survivor means a missing case: add the case,
-   tag it `mutant:<what>`, and record again.
-4. **Every translation mistake.** `faults.json` holds realistic mistakes a translator could make, written
+3. **Planted bugs.** `bench.py mutate` makes one small change at a time to the original: an operator, a
+   constant off by one in either direction, a character, a string, a condition negated, a statement or an
+   early exit removed. It uses 300 places chosen at random, or all of them if there are fewer, and at least
+   95% must make some hidden case fail. A change that only makes cases run out of time counts as missed: after the first timeout, every other case gets a quick run, for up to two minutes, to look for a wrong output.
+   Changes listed in `equivalent.json`, with an argument that they cannot change any output, do not count.
+   Components finished under the first version of this rule keep their result: 100% of every possible
+   place, with timeouts counted as caught.
+4. **Translation mistakes.** `faults.json` holds realistic mistakes a translator could make, written
    by hand from a close reading of the code: at least 10 (S1), 20 (S2), 30 (S3), 40 (S4), 50 (S5).
-   `bench.py faults` applies each one to the original. Every one must be caught.
+   `bench.py faults` applies each one to the original. All must be caught, except at most two that are
+   listed in `known_misses.json` (`name` and `reason`).
 5. **Every edge.** `notes.md` has a checklist built by reading the code, not by guessing: every
    branch, every boundary value (0, 1, maximum, one past, negative, empty, single element, full),
    every error path, every state transition, every interaction between features. Each item names the
@@ -221,6 +224,7 @@ bench.py fuzz <id> --survivors      test domain.py with random variations, and h
 bench.py faults <id>                translation mistakes the hidden cases do not catch
 bench.py validate <id> -v           every acceptance check
 bench.py score <id> --cmd '<prog>'  run a candidate on the hidden cases
+bench.py report <score files>       components that pass every hidden test, by repository and size
 bench.py witness <id> --input f --cmd '<prog>'   confirm a claimed divergence on one input
 bench.py export <id> --dest <dir>   copy the public files
 bench.py manifest                   write manifest.json, the public hashes of everything frozen

@@ -1,0 +1,9 @@
+ok
+ok
+trace=+Lf0 -Lf0 f0(1) +Lf0 notify -Lf0
+error: ValueError
+trace=+Lf0 -Lf0 f0(1) +Lf0 -Lf0 +Lf0 notify -Lf0
+2/1/10
+trace=+Lf0 -Lf0
+hits=0 misses=2 max=none cur=1
+lock=Lf0 cond=Cf0

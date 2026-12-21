@@ -1,0 +1,6 @@
+init 4080
+calloc 0 8 24 1
+calloc 1 40 24 1
+calloc 2 null
+check ok
+verify 2 0 14491006586706265973

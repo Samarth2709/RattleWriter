@@ -1,0 +1,9 @@
+ok
+ok
+ok
+ok
+ok
+key=none order=[-3,-9,8,-5,10,-4] items=[-9:-42,-5:-49,-4:9,-3:7,8:33,10:39] list={type=SL len=6 load=4 offset=0 index=[] maxes=[-3,10] lists=[-9,-5,-4,-3|8,10]}
+ok
+ok
+key=none set=[-10,-4,-3,-2,5,6,7,8,10] list={type=SL len=9 load=4 offset=0 index=[] maxes=[-2,8,10] lists=[-10,-4,-3,-2|5,6,7,8|10]}

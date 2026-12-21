@@ -1,0 +1,6 @@
+line config FOO
+line 	bool "a prompt" if BAR
+line 	help
+line # a comment
+line
+line ---help---

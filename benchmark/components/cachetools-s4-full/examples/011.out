@@ -1,0 +1,9 @@
+ok
+ok
+trace=+Cf0 -Cf0 f0(3) +Cf0 -Cf0 +Cf0 notify -Cf0
+1/3/10
+trace=+Cf0 -Cf0 f0(5) +Cf0 -Cf0 +Cf0 notify -Cf0
+2/5/10
+trace=+Cf0 -Cf0 f0(-1) +Cf0 -Cf0 +Cf0 notify -Cf0
+3/-1/10
+size=3 max=4 len=1 items=(3):1/3/10

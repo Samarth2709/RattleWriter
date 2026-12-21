@@ -1,0 +1,7 @@
+ok
+ok
+vars 2
+"<variable v, recursive, value 'suffix'>" 0
+"<variable pre-suffix, recursive, value '5'>" 0
+env 
+error: KconfigError Kconfig:3

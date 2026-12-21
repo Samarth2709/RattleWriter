@@ -1,0 +1,11 @@
+ok
+maxsize=none typed=0
+trace=+Lf0 -Lf0 f0(1) +Lf0 -Lf0 +Lf0 notify -Lf0
+1/1/10
+ok
+t=5
+trace=+Lf0 -Lf0 f0(1) +Lf0 -Lf0 +Lf0 notify -Lf0
+2/1/10
+trace=+Lf0 -Lf0
+hits=0 misses=2 max=none cur=1
+size=1 max=none len=1 items=(1):2/1/10

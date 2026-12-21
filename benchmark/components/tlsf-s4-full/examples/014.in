@@ -1,0 +1,8 @@
+dyn
+alloc 0 256
+refuse 1
+append 272 4096
+append 272 4096
+check
+dump
+free 0

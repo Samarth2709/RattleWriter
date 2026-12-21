@@ -1,0 +1,7 @@
+lp append 78 1
+lp first
+lp insertmeta after 12345
+lp dump
+lp first
+lp meta
+lp delete

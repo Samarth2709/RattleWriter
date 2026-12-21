@@ -1,0 +1,21 @@
+{
+ "id": "valkey-s1-backlen",
+ "repo": "valkey-io/valkey",
+ "commit": "6a3f40e843f4374a7d165c2a8dd1fb75590f04d1",
+ "upstream_dir": "valkey",
+ "license": "BSD-3-Clause",
+ "language": "c",
+ "type": "bit-exact-kernel",
+ "size": "S1",
+ "summary": "Writes a listpack entry's length in the reverse seven-bit format that follows the entry, and tells how many bytes that field takes when it is read back.",
+ "domain": "Lines `write <l>`, `size <l>` or `read <l> <byte>`, each ended by a newline, at most 100,000 bytes in all. l is a canonical decimal integer from 0 to 2^63-1, byte one from 0 to 255. domain.py is the exact definition.",
+ "scope": [
+  {"path": "src/backlen.c", "lines": [[19, 54], [73, 77]]}
+ ],
+ "provenance": [
+  {"path": "src/backlen.c", "upstream": "src/listpack.c", "excerpt": true, "glue_lines": [[1, 6]]}
+ ],
+ "build": [["{cc}", "{cflags}", "-std=gnu11", "-o", "runner", "runner.c"]],
+ "run": ["./runner"],
+ "timeout_s": 5
+}

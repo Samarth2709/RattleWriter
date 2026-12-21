@@ -1,0 +1,18 @@
+{
+ "id": "patricia-s2-insert",
+ "repo": "sile/patricia_tree",
+ "commit": "f959e447722792af0bd891a16376e1cd591f4bb9",
+ "upstream_dir": "patricia_tree",
+ "license": "MIT",
+ "language": "rust",
+ "type": "stateful-engine",
+ "size": "S2",
+ "summary": "Insertion into a patricia tree whose nodes are single heap blocks: label splitting, sibling order, and the 255-byte label limit.",
+ "domain": "First line `bytes` or `str`, then lines `insert KEY VALUE` (key in hex, valid UTF-8 for `str`; value a signed 64-bit integer) and `dump`; at most 2,000,000 bytes, with limits on tree depth and total work. domain.py is the exact definition.",
+ "scope": [{"path": "src/node.rs", "lines": [[130, 195], [272, 353], [355, 476], [479, 481]]}],
+ "provenance": [{"path": "src/node.rs", "upstream": "src/node.rs", "excerpt": true},
+                {"path": "src/keys.rs", "upstream": "src/lib.rs", "excerpt": true}],
+ "build": [["cargo", "build", "{cargo_flags}", "--offline", "--quiet"]],
+ "run": ["target/{profile}/runner"],
+ "timeout_s": 5
+}

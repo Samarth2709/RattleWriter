@@ -1,0 +1,7 @@
+line if (A && B
+reset
+line if A B
+reset
+line if A &&
+reset
+line if A ~ B

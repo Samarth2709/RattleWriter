@@ -1,0 +1,30 @@
+# hand
+ante 0 1; ante 1 1; ante 2 1; ante 3 1; collect 1,1,1,1 4; blind 0 1; blind 1 2; hole 0 2c 0; hole 1 2d 0; hole 2 2h 0; hole 3 2s 0; hole 0 3c 0; hole 1 3d 0; hole 2 3h 0; hole 3 3s 0
+on=1 street=0 turn=2 queue=2,3,0,1 call=2 min=4 pot=11 max=39 live=1111 bets=1,2,0,0 stacks=38,37,39,39 total=7 pots=0+4@0,1,2,3
+raise 2 12
+on=1 street=0 turn=3 queue=3,0,1 call=12 min=22 pot=39 max=39 live=1111 bets=1,2,12,0 stacks=38,37,27,39 total=19 pots=0+4@0,1,2,3
+call 3 12
+on=1 street=0 turn=0 queue=0,1 call=11 min=22 pot=39 max=39 live=1111 bets=1,2,12,12 stacks=38,37,27,27 total=31 pots=0+4@0,1,2,3
+fold 0
+on=1 street=0 turn=1 queue=1 call=10 min=22 pot=39 max=39 live=0111 bets=1,2,12,12 stacks=38,37,27,27 total=31 pots=0+4@1,2,3
+fold 1; collect 1,2,12,12 27; burn 4c; board 4d4h4s
+on=1 street=1 turn=2 queue=2,3 call=0 min=2 pot=27 max=27 live=0011 bets=0,0,0,0 stacks=38,37,27,27 total=31 pots=2+29@2,3
+raise 2 10
+on=1 street=1 turn=3 queue=3 call=10 min=20 pot=27 max=27 live=0011 bets=0,0,10,0 stacks=38,37,17,27 total=41 pots=2+29@2,3
+fold 3; collect 0,0,0,0 0; push 0,0,29,0 29 0 - -; pull 2 39
+on=0 street=- turn=- queue=. call=- min=- pot=- max=- live=0010 bets=0,0,0,0 stacks=38,37,56,27 total=2 pots=2+0@2
+setup antes=1,1,1,1 blinds=1,2,0,0 stacks=40,40,40,40 players=4 streets=0,1,2,3 boards=0 types=0
+seat 0 payoff=-2 hole=. up=. seen=. down=. open=. stack=0 ante=1 blind=1
+seat 1 payoff=-3 hole=. up=. seen=. down=. open=. stack=0 ante=1 blind=2
+seat 2 payoff=16 hole=2h3h up=00 seen=???? down=2h3h open=. stack=0 ante=1 blind=0
+seat 3 payoff=-13 hole=. up=. seen=. down=. open=. stack=0 ante=1 blind=0
+board 4d/4h/4s
+board 0 4d4h4s
+deck 5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs
+burnt=4c mucked=2c3c2d3d2s3s discarded=./././. reserved=4c2c3c2d3d2s3s
+inplay=4d4h4s2h3h away=5c5d5h5s6c6d6h6s7c7d7h7s8c8d8h8s9c9d9h9sTcTdThTsJcJdJhJsQcQdQhQsKcKdKhKsAcAdAhAs4c2c3c2d3d2s3s
+posting antes=0000 next=. blinds=0000 next=. collect=0
+dealing burn=0 hole=./././. next=- board=0 next=-
+betting opener=2 actor=- raise=10 count=1 acted=2,3 shorts=.
+showdown allin=0 folded=1 selectors=. runouts=- selected=0 return=-/0 queue=. next=-
+payout kill=0000 next=. pull=0000 next=. pushed=29 amounts=2

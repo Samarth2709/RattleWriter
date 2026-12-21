@@ -1,0 +1,5 @@
+data - none 0 10240 <!DOCTYPE html><p class=a id="b&amp;c">Hi<br/></p>
+data - none 0 10240 a &lt; b &amp;&amp; c &copy; &#x41;&#66
+data - none 0 10240 <!-- a comment --><!-- -- --!>
+rcdata title none 0 10240 a &amp; <b>not a tag</b></title >after
+rawtext style none 0 10240 a &amp; <b></style>after

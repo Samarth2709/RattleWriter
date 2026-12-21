@@ -1,0 +1,7 @@
+bytes
+insert 666f6f 1
+dump
+insert 626172 2
+dump
+insert 62617a 3
+dump

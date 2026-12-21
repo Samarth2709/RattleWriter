@@ -1,0 +1,3 @@
+line range 1 0x10 if A
+line select B if C
+line imply "B"

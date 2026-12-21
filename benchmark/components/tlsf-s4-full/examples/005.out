@@ -1,0 +1,13 @@
+dyn
+resize 144 ok
+alloc 0 8 128
+resize 4248 ok
+realloc 0 144 4096 1
+resize 4768 ok
+aalloc 1 4352 104 1
+check ok
+resize 4248 ok
+free 1 ok
+resize 0 ok
+free 0 ok
+dump fixed=0 size=0 arena=-1 fl=0

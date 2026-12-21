@@ -1,0 +1,26 @@
+stream
+stream-start 0:0:0 0:0:0 1
+flow-sequence-start 0:0:0 1:0:1
+flow-sequence-start 1:0:1 2:0:2
+flow-sequence-start 2:0:2 3:0:3
+flow-sequence-end 3:0:3 4:0:4
+flow-sequence-end 4:0:4 5:0:5
+flow-sequence-end 5:0:5 6:0:6
+stream-end 6:1:0 6:1:0
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+error: SCANNER 3:0:3 3:0:3
+context: while increasing flow level
+problem: exceeded maximum nesting depth
+1 none 0:0:0 0:0:0
+stream
+stream-start 0:0:0 0:0:0 1
+block-sequence-start 0:0:0 0:0:0
+block-entry 0:0:0 1:0:1
+block-sequence-start 2:0:2 2:0:2
+block-entry 2:0:2 3:0:3
+error: SCANNER 4:0:4 4:0:4
+context: while increasing block level
+problem: exceeded maximum nesting depth
+1 none 0:0:0 0:0:0

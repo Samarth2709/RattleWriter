@@ -1,0 +1,4 @@
+sym S unknown foo
+sym T string foo
+eval = S T
+eval != S T

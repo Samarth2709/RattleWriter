@@ -1,0 +1,5 @@
+ok
+ok
+trace=+Lf0 -Lf0 f0(1) [ok] +Lf0 -Lf0
+9/1/0
+size=1 max=4 len=1 items=(1):9/1/0

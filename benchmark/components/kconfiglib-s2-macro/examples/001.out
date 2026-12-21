@@ -1,0 +1,9 @@
+ok
+ok
+"hello world"
+ok
+"hello moon"
+vars 2
+"<variable name, recursive, value 'moon'>" 0
+"<variable greeting, recursive, value 'hello $(name)'>" 0
+env 

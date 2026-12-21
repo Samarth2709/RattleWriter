@@ -1,0 +1,6 @@
+fwrap f0 fifo bare default -
+params f0
+calls f0 0 130
+info f0
+cclear f0
+info f0

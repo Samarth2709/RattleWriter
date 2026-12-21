@@ -1,0 +1,21 @@
+{
+ "id": "jmespath-s1-comparator",
+ "repo": "jmespath/jmespath.py",
+ "commit": "2812594e69d43098ef60f81f4efc404c071b0418",
+ "upstream_dir": "jmespath",
+ "license": "MIT",
+ "language": "python",
+ "type": "rule-engine",
+ "size": "S1",
+ "summary": "Evaluates the six JMESPath comparison operators on two JSON values, with JMESPath's rules for booleans, numbers and other types.",
+ "domain": "UTF-8 text of at most 2,000,000 bytes. Each non-empty line is `<op>\\t<left>\\t<right>` with op in eq, ne, lt, gt, lte, gte and two JSON texts. Numbers are integers in signed 64 bits, no fractions, exponents, NaN or Infinity. Nesting is at most 500 and strings have no unpaired surrogates. domain.py is the exact definition.",
+ "scope": [{"path": "src/jmespath/visitor.py", "lines": [[8, 15], [32, 38], [43, 46], [54, 56], [77, 85], [87, 95], [99, 105]]}],
+ "provenance": [
+  {"path": "src/jmespath/visitor.py", "upstream": "jmespath/visitor.py", "excerpt": true, "glue_lines": [[1, 1]]},
+  {"path": "src/jmespath/compat.py", "upstream": "jmespath/compat.py"},
+  {"path": "src/jmespath/__init__.py", "upstream": null, "reason": "Empty package marker. Upstream's __init__.py imports the whole library, which this component does not ship."}
+ ],
+ "build": [],
+ "run": ["{python}", "runner.py"],
+ "timeout_s": 5
+}

@@ -1,0 +1,11 @@
+1:7 StartTag "title"
+1:8 Characters "a"
+1:9 Characters "<"
+1:11 Characters "b>"
+1:19 EndTag "title"
+1:27 StartTag "script"
+1:28 Characters "a"
+1:29 Characters "<"
+1:31 Characters "b>"
+1:40 EndTag "script"
+1:40 end errors=0
